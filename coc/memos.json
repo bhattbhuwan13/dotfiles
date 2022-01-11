@@ -1,0 +1,5637 @@
+{
+  "coc-python|global": {
+    "INTERPRETERS_CACHE_v3_CondaEnvFileService": [],
+    "INTERPRETERS_CACHE_v3_CondaEnvService": [],
+    "INTERPRETERS_CACHE_v3_VirtualEnvService": [
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "66c230643c4d8f290d9ab0f09325a3ce5c691a6a7df705989cac8b3413a40f9c5118857b01ba137215de733c64a286a4c87ef1627c5a99ab6e58d639dc3b063d",
+        "envName": "3.7.11",
+        "type": "Pyenv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "47c45aebcd52c47e1e2b131ffeb6f5c429f3ce8cfccd616d6d1f40c69adb76f90106cd3493e55fe073ca2fb34d585d5bef2a7bedc01566ce436a59fff0623258",
+        "envName": "3.7.11",
+        "type": "Pyenv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "e69630cb6d5be1d18bbd06bdc3cf69b2718bef6e2b6fc807e03f1d803ce4dfb9581f961033b723b6ac1daba4c1340ced3d1cd81e2353be3af9437d216157bb15",
+        "envName": "3.7.11",
+        "type": "Pyenv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.11-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11",
+        "fileHash": "51c517dabe20f4b38176beaa9304f9ed485368c79913afd64c2505347081dfc3864a9c7348d7d71ef4466466dec98c43645c08a010ebb31d928de970e0c76eaf",
+        "envName": "3.8.11",
+        "type": "Pyenv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.11-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11",
+        "fileHash": "eecffde53d8eb5353a3fd7e025989f2d28cff7b02347ede2a98c55d7f694b15346b2ab4f50187883aeaeba26d47ac1da68db89efc6f76584f4e08f8dbae644cd",
+        "envName": "3.8.11",
+        "type": "Pyenv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.11-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11",
+        "fileHash": "304930a40ed7ef5e671b0ffb91962b4fe50647341e6d9ebd619bf147d854f1e628e44636cc64b9c703674149e95161c78e9fa014b18fcee403dc4964b63506d2",
+        "envName": "3.8.11",
+        "type": "Pyenv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7",
+        "fileHash": "bb372b04e33e8a69ffa4c4ebec49d2e373b77ee8e64a93848e7b37e132d14a4108711da864c395cf790f98dbf3bfda2eb25f5700c5e576cb10896cdfae49f512",
+        "envName": "3.8.7",
+        "type": "Pyenv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7",
+        "fileHash": "b824f8ed17830d494e4fd3667419dbdddc2219dfeb57bc73796e241ad4dce6fcef19968003855001ce880cf935afdb89e6ccbd81cceed1d4da96d886cbac0944",
+        "envName": "3.8.7",
+        "type": "Pyenv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7",
+        "fileHash": "26cb87ae31b4807f0aba374f95a7616384c7d4743846a036941bc7ef8a9b7214e3a0d7f3888fe4cf39440143a9147cf11d794dcf907b14694cdc0ad99a162eee",
+        "envName": "3.8.7",
+        "type": "Pyenv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/cleancode/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/cleancode",
+        "fileHash": "2337f8c755d824f700e61c393a4ff903ed669d942f3b5b33cfdba2672e384aee5f8443398e5fef9ce254ed540c8ff33c25ae556439e28764101d963c0bf366fe",
+        "envName": "cleancode",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/cleancode/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/cleancode",
+        "fileHash": "c5352790f6770de92a4f1db0be02e30b5b7368a0c3b6173a483ba3f83a06897d79a37d6567d93b41d297b8dcf45ebea35db1eeb39ccffae70446840774a50cd1",
+        "envName": "cleancode",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/cleancode/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/cleancode",
+        "fileHash": "02301eaf2d406c9d74c87edf3051499219bcdb1937905699c608cb0eee12c41f9a3ffd30f6a33d62d136be13adec2d28bdec22518e030af32398eee92a787ac1",
+        "envName": "cleancode",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/django-api/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/django-api",
+        "fileHash": "2c86658b76fbcefdc7a86b75dcb21d500a38e773fecddb2a51748758bbe140414a8d20e465c786e777d58da70b473d72ac37569651d157548e4e91cf8759e637",
+        "envName": "django-api",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/django-api/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/django-api",
+        "fileHash": "a3f43cea2b97822e50ff8008eacd886f36302d50daf47378958d975fbab134fe1cb9bced2654ba48372f90928854eaaa3987ffc589b2079303446d6ef1e43a38",
+        "envName": "django-api",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/django-api/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/django-api",
+        "fileHash": "fd2ec62b20f99cb0fd54ec9688b039d8717802ad52cddcb866de4ba630265609015e21de39b9e5bbdbc53b14db6267c4338a36ad6da98a1cf160c70f17cab5d0",
+        "envName": "django-api",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/ds/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/ds",
+        "fileHash": "74c1e9c8fd0112731ba90310994f963603e56fc1707f666f62d62785f682936212d43cc77963bd816a40d18bfe27b63fa73467218c2fc22c466d9e4b4363963f",
+        "envName": "ds",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/ds/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/ds",
+        "fileHash": "7a9282c84db73e7d0d6375871d453085f928b248b3193f7f753bc94ae1bba89b24efd8ff04ef75e25859a61a352f06517c65e886e02e55bcd182b5e9553534a1",
+        "envName": "ds",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/ds/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/ds",
+        "fileHash": "3b247706b0449277795a1ae4ed55db76721df5b2a864fcdce448abeb376c8de5ee14008687009356d2b26dcd6dd498d6b88af9fed2548f1492c94eb5ca6618fc",
+        "envName": "ds",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/hub/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/hub",
+        "fileHash": "4870dc2928ef13206ea0e3a41ea6a5aa3c9c5472728b2a2429dafe6cd4b2ccd35242bab4d6bc9a2c38f2d11c8a02d5df5341f99cbdf110b25d9117924d5ea88b",
+        "envName": "hub",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/hub/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/hub",
+        "fileHash": "cdb9ebcafc53b057f105275c90a40b8ccbbaa056c6dabb01bd21ff4be1fb4a88c2d0ed0896c7bef4bedd906676c97bc38d51d64b01ad0fa23da10a45296d1f4e",
+        "envName": "hub",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/hub/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/hub",
+        "fileHash": "5f634e8a5cd4929b0b6b801148fb66df75ffa80245910d9be2bf0d5ff0b79e53ca569e2fc4ff21f6c2cb2bcf6c7862b318ea9d470f315690cc83087e096f1604",
+        "envName": "hub",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/list/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/list",
+        "fileHash": "b1ed895e149a621b11266531ee75ab46110487a6e1a7f5ce92d16615d8f5870c289ad5446fb8da042823d651b35d80160b40524eb0137c2e3ff634dc87593878",
+        "envName": "list",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/list/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/list",
+        "fileHash": "79b3eef43642865a2b7336ec6f117149746d93675fa73efa876f70d10713650b794827175d44b88c461cfba52f725b929f79b25e3065e33a20e4e3ceda024632",
+        "envName": "list",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn",
+        "fileHash": "c0a079a37a67fa091297231aebcf24c88f8f63a34011c65ed8afdd13b9d9a8476a033501782cb326ba7d845ae254c050a782dd7f43ec41c8ff0f243794eb6a57",
+        "envName": "mazaryn",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn",
+        "fileHash": "9b1c80bde6f44229bdb6dae83caa3e7d5dce5aca6608630954535b2dc60c69b7f7e5430d516c450e5403d9ca573d943581e35a64f0ac12f96f68b76e5d720e25",
+        "envName": "mazaryn",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn",
+        "fileHash": "2d5cfc5a5c0e7510796cb645774159d78f79d3887a878fba002dd10568c1723e9d16d90f191dc8299fb16f05cf1644f539c97071f84f848fc1a0255b3c90fc83",
+        "envName": "mazaryn",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/mlops/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mlops",
+        "fileHash": "2c24064f8d7d92368e5b3cc509ad2c914c596ec53c95fbb7b3d6f9ce1a8acf9bd5dd0b378621a5b626ab0ad490811315c2f8dee755e07d1e35c965eb578222ec",
+        "envName": "mlops",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/mlops/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mlops",
+        "fileHash": "b25f0d7d6ecc70221a5965db471bb738d8370545cb9b87bd02afc6e44b3980d75204d817372c4fe496b87fe9825ab7add7d82d239f2a3df477855df305f85662",
+        "envName": "mlops",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/mlops/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mlops",
+        "fileHash": "398363f0933b627893150ace671872411887118c5cd79941a5d1a73dcc0879fb90a3dd95bce06f0704521f84572d01c48d2636f2cb2f4cd806fa2b80a38ce593",
+        "envName": "mlops",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/neovim3/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/neovim3",
+        "fileHash": "3dfb90ba62ff14df7af1fa7130235286c97d821e3236d9200db17c83d290c3ed823869e1d8b09c7a58b8c12c6b403eb5b13931649092df2338faaefa6d9fd148",
+        "envName": "neovim3",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/neovim3/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/neovim3",
+        "fileHash": "7375c48177e6d9456b45adfe7fbf76023fd14a8448e7b676515b179f59f3abeae0a2470f8ff68f8b9e49c6afb50534aa1b96765d8f89436a5c2de9ff8a05b29b",
+        "envName": "neovim3",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/neovim3/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/neovim3",
+        "fileHash": "d45b1999b89b4b7aa514407aff1ae52365b2c17844e7e5193ab3f4aa6fd30e23943d89945529e0e9934d73a6f5756d15ad8cbf8d83a057d571d6f185ea3e5213",
+        "envName": "neovim3",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground",
+        "fileHash": "6e8b77c86552fdd535b29a281a829fe4452532c5043216b42d6538ef164f79a19ec3fa33b1733d48899c3fde6107b0d64f386130ee7ee8b28b0fe9913946a716",
+        "envName": "numpy_playground",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground",
+        "fileHash": "138c289519ffb854475653a46ca5e565a3ee82e9e9f6662a157df12454e1e9400e6782e4ebe3e94edd77b089b844a20166fcee49c924a72435e08cf406a39c5c",
+        "envName": "numpy_playground",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground",
+        "fileHash": "26c073f1c2d8845894e1d4974071af7b2b9d23e39821a08b4dd9a81082b3c438d157987c57125f40411bbf01fe20564d54047ad649bb3f4e0e8ba2d997860b90",
+        "envName": "numpy_playground",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/pcrd/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pcrd",
+        "fileHash": "e584c789a6c4d7cab10adb9a8f6ff8c7ce1d2d52e5178fad4662f13a2b6353e05ed171445b272c6e257a0fbdda9a41c60f5f8b9bcdd9cecd9eb912363c04d888",
+        "envName": "pcrd",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/pcrd/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pcrd",
+        "fileHash": "11785ef56634d9effbdce29cc2df4599b8d732ad97b52dcaa851ef0dfa0fb2f4bdb9935382f789708dce7d3a2d917857caa0c7a7114f267ccef89aa32f702148",
+        "envName": "pcrd",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/pcrd/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pcrd",
+        "fileHash": "0a061f57d7bc38fda1d320fbcf91beadabc9db19a1b60d14815970a4570569aa70c298579e60419dad38bace92138f607a3f843d6dd06b564acb9bf2f36d5179",
+        "envName": "pcrd",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/pycord/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pycord",
+        "fileHash": "a64c6787e30a150762e54f8a1c520bf09461256e9c6169f1b6c36dc4cd758e601b8c318b069f46c1dcdf9c0fffb78bb0c3f7c1f79df2030151a09e5a60cdf8f1",
+        "envName": "pycord",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/pycord/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pycord",
+        "fileHash": "402883f76290de33680f964f4cbbe9e1bfce1a8758382866fa83d6f4f25606f024d0e9b3d3253e530995b93fc262dbbf3b90274c4f95c38e916bd4aef05c4da8",
+        "envName": "pycord",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/pycord/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pycord",
+        "fileHash": "0305fabd87ec8fac566a2f310a7fce013c311d4fa7397bc4de9f22847c3f182ef37e2c032298b8e20672ee84308e8d51a3cbeba6241a479a5ad86f0207f74500",
+        "envName": "pycord",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/qair/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/qair",
+        "fileHash": "62f66870bb88f352651c63a5d77c474deb8aecc0a0a5de9ec91945cab099488286c945272f7af068ad67e0c62050bd8ea006c92c6821171d3556a350b208d7dc",
+        "envName": "qair",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/qair/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/qair",
+        "fileHash": "9256698c180ffb9c0250aa6e736b41e01a0eb752d6f9aaa3ae50da571bb086b692440eca2e1a9375459c26cb66a84db12bfc64a28a5545b7efe1d3b5312ec400",
+        "envName": "qair",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/qair/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/qair",
+        "fileHash": "36fa9a7e41f0e057900c5f7238c7f215cb7207a6a051b4cf13344fc99fdfadcdd26da60acde3094bbed5868b2903acc4c5c0757c36eef6a483dbf7e76600b14f",
+        "envName": "qair",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/refactor/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/refactor",
+        "fileHash": "9dfd6465f2c8a7d616d148c5d4c8f61ce853076ca952ed8bd48d40c90350810fe7d15136a8598cd746a29627901615a7b23e18c4ca5c860c7a4f8b94b8cfa495",
+        "envName": "refactor",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/refactor/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/refactor",
+        "fileHash": "411525478ea629421035b2d5cd866233d71362e258fb8c6cf35d2f6ffc4e5f16501d7e70cd4ee431c5a3adfaab612fbb3545d02413f369c0ee83c8ebe8eb4957",
+        "envName": "refactor",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/refactor/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/refactor",
+        "fileHash": "4876492b43b54010c3d3d41cf678fc8cba313f9b0ac908c1081ff79c799d0d7faeb7e8bbab19c8d4e049493b424525ca027e9f130ece753b9cff59ebde595ae1",
+        "envName": "refactor",
+        "type": "Venv"
+      }
+    ],
+    "/usr/bin/python2.7.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/bin/python2.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2"
+      },
+      "expiry": 1641657208102
+    },
+    "/usr/bin/python2.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/bin/python2",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2"
+      },
+      "expiry": 1641657208105
+    },
+    "/usr/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2"
+      },
+      "expiry": 1641657208108
+    },
+    "/usr/local/bin/python3.9.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3.9",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+        "fileHash": "5d77ea4dfe776ea910160e5bd83081ec2fd12b79ec6bfcc8b24fda927c4553c1c38ea5fa1939165d4fd56364295c3827130290ee5489973558aefd5ab21383f0"
+      },
+      "expiry": 1641657208112
+    },
+    "/usr/local/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+        "fileHash": "d6a6d489dd4eb00b02d3213d192aeba9c519971d6a8a3b603def16f8dfbce6d5d8f7078035d2b08b597fa8c063515a4ae7f16852f9b8ea75f5c8baed42a77f0c"
+      },
+      "expiry": 1641657208115
+    },
+    "/Users/bhuwanbhatt/Documents/assignment/bin/python3.8.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/assignment/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.10-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 10,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.10-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/assignment",
+        "fileHash": "7a8f70e4a2468ea575c0de8f07ca6f67c08606579f1abd9f70cb924f387d857245ed8a9d6cf205377f2986dff13afff19ae480fedbd8b9dcaa78489a9effd109"
+      },
+      "expiry": 1624209795560
+    },
+    "/usr/local/opt/python@3.8/bin/python3.8.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/local/opt/python@3.8/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/usr/local/Cellar/python@3.8/3.8.12_1/Frameworks/Python.framework/Versions/3.8",
+        "fileHash": "88ffac91ffdeeda6ddf5bdb9d176b464300a5a5d85a14ed8f7d082792f27077a2ab636a28340de880f384a674b4eb5098f26a5fc9552ac2677f2da3c3c99b1d1"
+      },
+      "expiry": 1641657208133
+    },
+    "/usr/local/opt/python@3.8/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/local/opt/python@3.8/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/usr/local/Cellar/python@3.8/3.8.12_1/Frameworks/Python.framework/Versions/3.8",
+        "fileHash": "7072414380b97ecc8fe0a628a48922af4d0f5f09c3cb938bcff1a0fcb60d28013dc5f328d71231397507d5bd20b2c5d3b62e6979144ff69caf4619acae13ef5c"
+      },
+      "expiry": 1641657208137
+    },
+    "/Users/bhuwanbhatt/Documents/assignment/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/assignment/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.10-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 10,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.10-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/assignment",
+        "fileHash": "c287dd8a70524909b6a77bc5c3c859a87f806828c67e59b3768658ce4fee4e8cc93ddbb700234a33d14ce772f7587ee76a65097153d7d62173c6e433f4280c06"
+      },
+      "expiry": 1624209795566
+    },
+    "/Users/bhuwanbhatt/Documents/assignment/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/assignment/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.10-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 10,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.10-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/assignment",
+        "fileHash": "f15b9ddc58cd0db3f30e51163e046efbf13c8d06473c1d2991c26e1ff227bd54abde5c8a4e87f30da1f26a742df7cc1dd54fd3b11b35bfb2c06031a42748032f"
+      },
+      "expiry": 1624209795565
+    },
+    "/Users/bhuwanbhatt/Documents/assignment/bin/python3.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "f15b9ddc58cd0db3f30e51163e046efbf13c8d06473c1d2991c26e1ff227bd54abde5c8a4e87f30da1f26a742df7cc1dd54fd3b11b35bfb2c06031a42748032f"
+      },
+      "expiry": 1624209795722
+    },
+    "/Users/bhuwanbhatt/Documents/assignment/bin/python3.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.10 64-bit ('assignment': venv)",
+        "hash": "f15b9ddc58cd0db3f30e51163e046efbf13c8d06473c1d2991c26e1ff227bd54abde5c8a4e87f30da1f26a742df7cc1dd54fd3b11b35bfb2c06031a42748032f-c9b647885096d5d1cd7034f935ab214b"
+      },
+      "expiry": 1624209795741
+    },
+    "/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2"
+      },
+      "expiry": 1641657208574
+    },
+    "INTERPRETERS_CACHE_v3_CurrentPathService": [
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "e69630cb6d5be1d18bbd06bdc3cf69b2718bef6e2b6fc807e03f1d803ce4dfb9581f961033b723b6ac1daba4c1340ced3d1cd81e2353be3af9437d216157bb15",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/local/opt/python@3.8/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/usr/local/Cellar/python@3.8/3.8.12_1/Frameworks/Python.framework/Versions/3.8",
+        "fileHash": "88ffac91ffdeeda6ddf5bdb9d176b464300a5a5d85a14ed8f7d082792f27077a2ab636a28340de880f384a674b4eb5098f26a5fc9552ac2677f2da3c3c99b1d1",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "66c230643c4d8f290d9ab0f09325a3ce5c691a6a7df705989cac8b3413a40f9c5118857b01ba137215de733c64a286a4c87ef1627c5a99ab6e58d639dc3b063d",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "66c230643c4d8f290d9ab0f09325a3ce5c691a6a7df705989cac8b3413a40f9c5118857b01ba137215de733c64a286a4c87ef1627c5a99ab6e58d639dc3b063d",
+        "type": "Unknown"
+      }
+    ],
+    "/usr/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/usr/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.2-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 2,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.2-final"
+        },
+        "sysPrefix": "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.8",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2"
+      },
+      "expiry": 1641657208525
+    },
+    "INTERPRETERS_CACHE_v3_KnownPathsService": [
+      {
+        "architecture": 3,
+        "path": "/usr/local/opt/python@3.8/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/usr/local/Cellar/python@3.8/3.8.12_1/Frameworks/Python.framework/Versions/3.8",
+        "fileHash": "7072414380b97ecc8fe0a628a48922af4d0f5f09c3cb938bcff1a0fcb60d28013dc5f328d71231397507d5bd20b2c5d3b62e6979144ff69caf4619acae13ef5c",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/local/opt/python@3.8/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/usr/local/Cellar/python@3.8/3.8.12_1/Frameworks/Python.framework/Versions/3.8",
+        "fileHash": "88ffac91ffdeeda6ddf5bdb9d176b464300a5a5d85a14ed8f7d082792f27077a2ab636a28340de880f384a674b4eb5098f26a5fc9552ac2677f2da3c3c99b1d1",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/shims/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "0686940fb1480f4f686e15e0370dc0398ca590848c069429c38a41fa346efd440ecc8889266d3406ee4908f066ed99792cb22de9d7094d5670fac37fce1ac62d",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/shims/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "3288230b3173aa142d1848c795121d654422a912a1af805a456b9197736f6e0cd42c0a45b9afddccb81015cdc5ce1a027fe7760b475f5b94008c7b51092a2921",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/shims/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "63bef2fd75e8a6f89e91b93523383caa2bc40d2d4ea51a6eb1b83cd0f7142b6e204c5591e2d054e9538b8f4821ebf38130f5001bf30e7efbcc2d27d21650a8ab",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/shims/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/usr/local/Cellar/python@3.8/3.8.12_1/Frameworks/Python.framework/Versions/3.8",
+        "fileHash": "585ad96dd657ac53c288af4313c510fdc6cef65a70168defacaa946bead5deef2789b31987ef4a5f834b72b2b807184bc90df346be0c126c06cc94a16b7545fe",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+        "fileHash": "d6a6d489dd4eb00b02d3213d192aeba9c519971d6a8a3b603def16f8dfbce6d5d8f7078035d2b08b597fa8c063515a4ae7f16852f9b8ea75f5c8baed42a77f0c",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3.9",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+        "fileHash": "5d77ea4dfe776ea910160e5bd83081ec2fd12b79ec6bfcc8b24fda927c4553c1c38ea5fa1939165d4fd56364295c3827130290ee5489973558aefd5ab21383f0",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python2",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python2.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.2-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 2,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.2-final"
+        },
+        "sysPrefix": "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.8",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/shims/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "0686940fb1480f4f686e15e0370dc0398ca590848c069429c38a41fa346efd440ecc8889266d3406ee4908f066ed99792cb22de9d7094d5670fac37fce1ac62d",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/shims/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "3288230b3173aa142d1848c795121d654422a912a1af805a456b9197736f6e0cd42c0a45b9afddccb81015cdc5ce1a027fe7760b475f5b94008c7b51092a2921",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/shims/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "63bef2fd75e8a6f89e91b93523383caa2bc40d2d4ea51a6eb1b83cd0f7142b6e204c5591e2d054e9538b8f4821ebf38130f5001bf30e7efbcc2d27d21650a8ab",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/shims/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/usr/local/Cellar/python@3.8/3.8.12_1/Frameworks/Python.framework/Versions/3.8",
+        "fileHash": "585ad96dd657ac53c288af4313c510fdc6cef65a70168defacaa946bead5deef2789b31987ef4a5f834b72b2b807184bc90df346be0c126c06cc94a16b7545fe",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+        "fileHash": "d6a6d489dd4eb00b02d3213d192aeba9c519971d6a8a3b603def16f8dfbce6d5d8f7078035d2b08b597fa8c063515a4ae7f16852f9b8ea75f5c8baed42a77f0c",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3.9",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+        "fileHash": "5d77ea4dfe776ea910160e5bd83081ec2fd12b79ec6bfcc8b24fda927c4553c1c38ea5fa1939165d4fd56364295c3827130290ee5489973558aefd5ab21383f0",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python2",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python2.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.2-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 2,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.2-final"
+        },
+        "sysPrefix": "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.8",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+        "fileHash": "d6a6d489dd4eb00b02d3213d192aeba9c519971d6a8a3b603def16f8dfbce6d5d8f7078035d2b08b597fa8c063515a4ae7f16852f9b8ea75f5c8baed42a77f0c",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/local/bin/python3.9",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+        "fileHash": "5d77ea4dfe776ea910160e5bd83081ec2fd12b79ec6bfcc8b24fda927c4553c1c38ea5fa1939165d4fd56364295c3827130290ee5489973558aefd5ab21383f0",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python2",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python2.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "2.7.16-final",
+          "major": 2,
+          "minor": 7,
+          "patch": 16,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "2.7.16-final"
+        },
+        "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "type": "Unknown"
+      },
+      {
+        "architecture": 3,
+        "path": "/usr/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.2-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 2,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.2-final"
+        },
+        "sysPrefix": "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.8",
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "type": "Unknown"
+      }
+    ],
+    "PipEnvInformation": [],
+    "/Users/bhuwanbhatt/Documents/assignment/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.10 64-bit",
+        "hash": "c287dd8a70524909b6a77bc5c3c859a87f806828c67e59b3768658ce4fee4e8cc93ddbb700234a33d14ce772f7587ee76a65097153d7d62173c6e433f4280c06-602852236563ab7b647da90e3606d11d"
+      },
+      "expiry": 1624209796530
+    },
+    "/usr/local/opt/python@3.8/bin/python3.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.12 64-bit",
+        "hash": "7072414380b97ecc8fe0a628a48922af4d0f5f09c3cb938bcff1a0fcb60d28013dc5f328d71231397507d5bd20b2c5d3b62e6979144ff69caf4619acae13ef5c-3471f620abcdeeb441423f0b547ca5a1"
+      },
+      "expiry": 1641657341296
+    },
+    "/usr/local/bin/python3.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.9.9 64-bit",
+        "hash": "d6a6d489dd4eb00b02d3213d192aeba9c519971d6a8a3b603def16f8dfbce6d5d8f7078035d2b08b597fa8c063515a4ae7f16852f9b8ea75f5c8baed42a77f0c-d125ba38664006f0294383288df23aa1"
+      },
+      "expiry": 1641657208615
+    },
+    "/usr/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 2.7.16 64-bit",
+        "hash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2-f5b651b9c4b75532b11ae83303c43d14"
+      },
+      "expiry": 1641657341308
+    },
+    "/usr/bin/python3.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.2 64-bit",
+        "hash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2-4bc3c9f5346452a4fe404c621ebcd443"
+      },
+      "expiry": 1641657341320
+    },
+    "/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 2.7.16 64-bit",
+        "hash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2-a9fb100b1ab04c53a774363838d4885e"
+      },
+      "expiry": 1640939649283
+    },
+    "InterpreterAutoSeletionRule-system": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.9.9-final",
+        "major": 3,
+        "minor": 9,
+        "patch": 9,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.9.9-final"
+      },
+      "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+      "fileHash": "d6a6d489dd4eb00b02d3213d192aeba9c519971d6a8a3b603def16f8dfbce6d5d8f7078035d2b08b597fa8c063515a4ae7f16852f9b8ea75f5c8baed42a77f0c",
+      "type": "Unknown",
+      "displayName": "Python 3.9.9 64-bit"
+    },
+    "/Users/bhuwanbhatt/Documents/assignment/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "c287dd8a70524909b6a77bc5c3c859a87f806828c67e59b3768658ce4fee4e8cc93ddbb700234a33d14ce772f7587ee76a65097153d7d62173c6e433f4280c06",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/Documents/assignment/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.10-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 10,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.10-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/Documents/assignment",
+          "fileHash": "c287dd8a70524909b6a77bc5c3c859a87f806828c67e59b3768658ce4fee4e8cc93ddbb700234a33d14ce772f7587ee76a65097153d7d62173c6e433f4280c06",
+          "type": "Unknown",
+          "displayName": "Python 3.8.10 64-bit"
+        }
+      },
+      "expiry": 1624209796581
+    },
+    "/usr/local/opt/python@3.8/bin/python3.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "7072414380b97ecc8fe0a628a48922af4d0f5f09c3cb938bcff1a0fcb60d28013dc5f328d71231397507d5bd20b2c5d3b62e6979144ff69caf4619acae13ef5c",
+        "info": {
+          "architecture": 3,
+          "path": "/usr/local/opt/python@3.8/bin/python3",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.12-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 12,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.12-final"
+          },
+          "sysPrefix": "/usr/local/Cellar/python@3.8/3.8.12_1/Frameworks/Python.framework/Versions/3.8",
+          "fileHash": "7072414380b97ecc8fe0a628a48922af4d0f5f09c3cb938bcff1a0fcb60d28013dc5f328d71231397507d5bd20b2c5d3b62e6979144ff69caf4619acae13ef5c",
+          "type": "Unknown",
+          "displayName": "Python 3.8.12 64-bit"
+        }
+      },
+      "expiry": 1641657341384
+    },
+    "/usr/local/bin/python3.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "d6a6d489dd4eb00b02d3213d192aeba9c519971d6a8a3b603def16f8dfbce6d5d8f7078035d2b08b597fa8c063515a4ae7f16852f9b8ea75f5c8baed42a77f0c",
+        "info": {
+          "architecture": 3,
+          "path": "/usr/local/bin/python3",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.9.9-final",
+            "major": 3,
+            "minor": 9,
+            "patch": 9,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.9.9-final"
+          },
+          "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+          "fileHash": "d6a6d489dd4eb00b02d3213d192aeba9c519971d6a8a3b603def16f8dfbce6d5d8f7078035d2b08b597fa8c063515a4ae7f16852f9b8ea75f5c8baed42a77f0c",
+          "type": "Unknown",
+          "displayName": "Python 3.9.9 64-bit"
+        }
+      },
+      "expiry": 1641657341423
+    },
+    "/usr/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "info": {
+          "architecture": 3,
+          "path": "/usr/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "2.7.16-final",
+            "major": 2,
+            "minor": 7,
+            "patch": 16,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "2.7.16-final"
+          },
+          "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+          "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+          "type": "Unknown",
+          "displayName": "Python 2.7.16 64-bit"
+        }
+      },
+      "expiry": 1641657341410
+    },
+    "/usr/bin/python3.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "info": {
+          "architecture": 3,
+          "path": "/usr/bin/python3",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.2-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 2,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.2-final"
+          },
+          "sysPrefix": "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.8",
+          "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+          "type": "Unknown",
+          "displayName": "Python 3.8.2 64-bit"
+        }
+      },
+      "expiry": 1641657341436
+    },
+    "/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+        "info": {
+          "architecture": 3,
+          "path": "/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "2.7.16-final",
+            "major": 2,
+            "minor": 7,
+            "patch": 16,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "2.7.16-final"
+          },
+          "sysPrefix": "/System/Library/Frameworks/Python.framework/Versions/2.7",
+          "fileHash": "fe779c276a2cbfead74d365db0ac2cbfcea62106a4f0a4f6c9ded35d45b630e271af9461b8083f72f5c25478015c8409ecfa63d05b8eac8c5d1442777dd260d2",
+          "type": "Unknown",
+          "displayName": "Python 2.7.16 64-bit"
+        }
+      },
+      "expiry": 1640939649626
+    },
+    "InterpreterAutoSeletionRule-cachedInterpreters": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.9.9-final",
+        "major": 3,
+        "minor": 9,
+        "patch": 9,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.9.9-final"
+      },
+      "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+      "fileHash": "d6a6d489dd4eb00b02d3213d192aeba9c519971d6a8a3b603def16f8dfbce6d5d8f7078035d2b08b597fa8c063515a4ae7f16852f9b8ea75f5c8baed42a77f0c",
+      "type": "Unknown",
+      "displayName": "Python 3.9.9 64-bit"
+    },
+    "ProposeLSBanner": false,
+    "/Users/bhuwanbhatt/.pyenv/shims/python3.8.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/shims/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/usr/local/Cellar/python@3.8/3.8.12_1/Frameworks/Python.framework/Versions/3.8",
+        "fileHash": "585ad96dd657ac53c288af4313c510fdc6cef65a70168defacaa946bead5deef2789b31987ef4a5f834b72b2b807184bc90df346be0c126c06cc94a16b7545fe"
+      },
+      "expiry": 1641657208119
+    },
+    "/Users/bhuwanbhatt/.pyenv/shims/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/shims/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "3288230b3173aa142d1848c795121d654422a912a1af805a456b9197736f6e0cd42c0a45b9afddccb81015cdc5ce1a027fe7760b475f5b94008c7b51092a2921"
+      },
+      "expiry": 1641657208126
+    },
+    "/Users/bhuwanbhatt/.pyenv/shims/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/shims/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "0686940fb1480f4f686e15e0370dc0398ca590848c069429c38a41fa346efd440ecc8889266d3406ee4908f066ed99792cb22de9d7094d5670fac37fce1ac62d"
+      },
+      "expiry": 1641657208130
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/envs/django-api/bin/python3.8.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/envs/django-api/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/envs/django-api",
+        "fileHash": "fd2ec62b20f99cb0fd54ec9688b039d8717802ad52cddcb866de4ba630265609015e21de39b9e5bbdbc53b14db6267c4338a36ad6da98a1cf160c70f17cab5d0"
+      },
+      "expiry": 1639034174716
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/envs/django-api/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/envs/django-api/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/envs/django-api",
+        "fileHash": "a3f43cea2b97822e50ff8008eacd886f36302d50daf47378958d975fbab134fe1cb9bced2654ba48372f90928854eaaa3987ffc589b2079303446d6ef1e43a38"
+      },
+      "expiry": 1639034174717
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/envs/django-api/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/envs/django-api/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/envs/django-api",
+        "fileHash": "2c86658b76fbcefdc7a86b75dcb21d500a38e773fecddb2a51748758bbe140414a8d20e465c786e777d58da70b473d72ac37569651d157548e4e91cf8759e637"
+      },
+      "expiry": 1639034174719
+    },
+    "preferredGlobalPyInterpreter": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.9.9-final",
+        "major": 3,
+        "minor": 9,
+        "patch": 9,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.9.9-final"
+      },
+      "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+      "fileHash": "d6a6d489dd4eb00b02d3213d192aeba9c519971d6a8a3b603def16f8dfbce6d5d8f7078035d2b08b597fa8c063515a4ae7f16852f9b8ea75f5c8baed42a77f0c",
+      "type": "Unknown",
+      "displayName": "Python 3.9.9 64-bit"
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/envs/django-api/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.7 64-bit",
+        "hash": "2c86658b76fbcefdc7a86b75dcb21d500a38e773fecddb2a51748758bbe140414a8d20e465c786e777d58da70b473d72ac37569651d157548e4e91cf8759e637-6f94f4c2cd7ed0cd6481eb17937bdc34"
+      },
+      "expiry": 1639034175898
+    },
+    "/Users/bhuwanbhatt/.pyenv/shims/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.7.11 64-bit",
+        "hash": "0686940fb1480f4f686e15e0370dc0398ca590848c069429c38a41fa346efd440ecc8889266d3406ee4908f066ed99792cb22de9d7094d5670fac37fce1ac62d-20df2b58739b12c60edaaae82b3bdc65"
+      },
+      "expiry": 1641657341290
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/pycord/bin/python3.7.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/pycord/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pycord",
+        "fileHash": "0305fabd87ec8fac566a2f310a7fce013c311d4fa7397bc4de9f22847c3f182ef37e2c032298b8e20672ee84308e8d51a3cbeba6241a479a5ad86f0207f74500"
+      },
+      "expiry": 1641657208376
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/pycord/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/pycord/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pycord",
+        "fileHash": "402883f76290de33680f964f4cbbe9e1bfce1a8758382866fa83d6f4f25606f024d0e9b3d3253e530995b93fc262dbbf3b90274c4f95c38e916bd4aef05c4da8"
+      },
+      "expiry": 1641657208380
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/pycord/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/pycord/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pycord",
+        "fileHash": "a64c6787e30a150762e54f8a1c520bf09461256e9c6169f1b6c36dc4cd758e601b8c318b069f46c1dcdf9c0fffb78bb0c3f7c1f79df2030151a09e5a60cdf8f1"
+      },
+      "expiry": 1641657208385
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/pcrd/bin/python3.7.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/pcrd/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pcrd",
+        "fileHash": "0a061f57d7bc38fda1d320fbcf91beadabc9db19a1b60d14815970a4570569aa70c298579e60419dad38bace92138f607a3f843d6dd06b564acb9bf2f36d5179"
+      },
+      "expiry": 1641657208389
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/pcrd/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/pcrd/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pcrd",
+        "fileHash": "11785ef56634d9effbdce29cc2df4599b8d732ad97b52dcaa851ef0dfa0fb2f4bdb9935382f789708dce7d3a2d917857caa0c7a7114f267ccef89aa32f702148"
+      },
+      "expiry": 1641657208393
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/pcrd/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/pcrd/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pcrd",
+        "fileHash": "e584c789a6c4d7cab10adb9a8f6ff8c7ce1d2d52e5178fad4662f13a2b6353e05ed171445b272c6e257a0fbdda9a41c60f5f8b9bcdd9cecd9eb912363c04d888"
+      },
+      "expiry": 1641657208396
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground",
+        "fileHash": "138c289519ffb854475653a46ca5e565a3ee82e9e9f6662a157df12454e1e9400e6782e4ebe3e94edd77b089b844a20166fcee49c924a72435e08cf406a39c5c"
+      },
+      "expiry": 1641657208403
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground/bin/python3.7.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground",
+        "fileHash": "26c073f1c2d8845894e1d4974071af7b2b9d23e39821a08b4dd9a81082b3c438d157987c57125f40411bbf01fe20564d54047ad649bb3f4e0e8ba2d997860b90"
+      },
+      "expiry": 1641657208399
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground",
+        "fileHash": "6e8b77c86552fdd535b29a281a829fe4452532c5043216b42d6538ef164f79a19ec3fa33b1733d48899c3fde6107b0d64f386130ee7ee8b28b0fe9913946a716"
+      },
+      "expiry": 1641657208407
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/neovim3/bin/python3.7.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/neovim3/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/neovim3",
+        "fileHash": "d45b1999b89b4b7aa514407aff1ae52365b2c17844e7e5193ab3f4aa6fd30e23943d89945529e0e9934d73a6f5756d15ad8cbf8d83a057d571d6f185ea3e5213"
+      },
+      "expiry": 1641657208410
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/neovim3/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/neovim3/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/neovim3",
+        "fileHash": "7375c48177e6d9456b45adfe7fbf76023fd14a8448e7b676515b179f59f3abeae0a2470f8ff68f8b9e49c6afb50534aa1b96765d8f89436a5c2de9ff8a05b29b"
+      },
+      "expiry": 1641657208414
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/neovim3/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/neovim3/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/neovim3",
+        "fileHash": "3dfb90ba62ff14df7af1fa7130235286c97d821e3236d9200db17c83d290c3ed823869e1d8b09c7a58b8c12c6b403eb5b13931649092df2338faaefa6d9fd148"
+      },
+      "expiry": 1641657208418
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/mlops/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/mlops/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mlops",
+        "fileHash": "b25f0d7d6ecc70221a5965db471bb738d8370545cb9b87bd02afc6e44b3980d75204d817372c4fe496b87fe9825ab7add7d82d239f2a3df477855df305f85662"
+      },
+      "expiry": 1641657208425
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/mlops/bin/python3.8.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/mlops/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mlops",
+        "fileHash": "398363f0933b627893150ace671872411887118c5cd79941a5d1a73dcc0879fb90a3dd95bce06f0704521f84572d01c48d2636f2cb2f4cd806fa2b80a38ce593"
+      },
+      "expiry": 1641657208422
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/mlops/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/mlops/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mlops",
+        "fileHash": "2c24064f8d7d92368e5b3cc509ad2c914c596ec53c95fbb7b3d6f9ce1a8acf9bd5dd0b378621a5b626ab0ad490811315c2f8dee755e07d1e35c965eb578222ec"
+      },
+      "expiry": 1641657208428
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/mazaryn/bin/python3.8.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn",
+        "fileHash": "2d5cfc5a5c0e7510796cb645774159d78f79d3887a878fba002dd10568c1723e9d16d90f191dc8299fb16f05cf1644f539c97071f84f848fc1a0255b3c90fc83"
+      },
+      "expiry": 1641657208432
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/mazaryn/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn",
+        "fileHash": "9b1c80bde6f44229bdb6dae83caa3e7d5dce5aca6608630954535b2dc60c69b7f7e5430d516c450e5403d9ca573d943581e35a64f0ac12f96f68b76e5d720e25"
+      },
+      "expiry": 1641657208436
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/mazaryn/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn",
+        "fileHash": "c0a079a37a67fa091297231aebcf24c88f8f63a34011c65ed8afdd13b9d9a8476a033501782cb326ba7d845ae254c050a782dd7f43ec41c8ff0f243794eb6a57"
+      },
+      "expiry": 1641657208439
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/list/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/list/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/list",
+        "fileHash": "79b3eef43642865a2b7336ec6f117149746d93675fa73efa876f70d10713650b794827175d44b88c461cfba52f725b929f79b25e3065e33a20e4e3ceda024632"
+      },
+      "expiry": 1641657208443
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/list/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/list/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/list",
+        "fileHash": "b1ed895e149a621b11266531ee75ab46110487a6e1a7f5ce92d16615d8f5870c289ad5446fb8da042823d651b35d80160b40524eb0137c2e3ff634dc87593878"
+      },
+      "expiry": 1641657208446
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/hub/bin/python3.7.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/hub/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/hub",
+        "fileHash": "5f634e8a5cd4929b0b6b801148fb66df75ffa80245910d9be2bf0d5ff0b79e53ca569e2fc4ff21f6c2cb2bcf6c7862b318ea9d470f315690cc83087e096f1604"
+      },
+      "expiry": 1641657208449
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/hub/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/hub/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/hub",
+        "fileHash": "cdb9ebcafc53b057f105275c90a40b8ccbbaa056c6dabb01bd21ff4be1fb4a88c2d0ed0896c7bef4bedd906676c97bc38d51d64b01ad0fa23da10a45296d1f4e"
+      },
+      "expiry": 1641657208453
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/hub/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/hub/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/hub",
+        "fileHash": "4870dc2928ef13206ea0e3a41ea6a5aa3c9c5472728b2a2429dafe6cd4b2ccd35242bab4d6bc9a2c38f2d11c8a02d5df5341f99cbdf110b25d9117924d5ea88b"
+      },
+      "expiry": 1641657208457
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/ds/bin/python3.7.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/ds/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/ds",
+        "fileHash": "3b247706b0449277795a1ae4ed55db76721df5b2a864fcdce448abeb376c8de5ee14008687009356d2b26dcd6dd498d6b88af9fed2548f1492c94eb5ca6618fc"
+      },
+      "expiry": 1641657208460
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/ds/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/ds/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/ds",
+        "fileHash": "7a9282c84db73e7d0d6375871d453085f928b248b3193f7f753bc94ae1bba89b24efd8ff04ef75e25859a61a352f06517c65e886e02e55bcd182b5e9553534a1"
+      },
+      "expiry": 1641657208463
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/ds/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/ds/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/ds",
+        "fileHash": "74c1e9c8fd0112731ba90310994f963603e56fc1707f666f62d62785f682936212d43cc77963bd816a40d18bfe27b63fa73467218c2fc22c466d9e4b4363963f"
+      },
+      "expiry": 1641657208473
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/django-api/bin/python3.8.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/django-api/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/django-api",
+        "fileHash": "fd2ec62b20f99cb0fd54ec9688b039d8717802ad52cddcb866de4ba630265609015e21de39b9e5bbdbc53b14db6267c4338a36ad6da98a1cf160c70f17cab5d0"
+      },
+      "expiry": 1641657208476
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/django-api/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/django-api/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/django-api",
+        "fileHash": "a3f43cea2b97822e50ff8008eacd886f36302d50daf47378958d975fbab134fe1cb9bced2654ba48372f90928854eaaa3987ffc589b2079303446d6ef1e43a38"
+      },
+      "expiry": 1641657208479
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/django-api/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/django-api/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/django-api",
+        "fileHash": "2c86658b76fbcefdc7a86b75dcb21d500a38e773fecddb2a51748758bbe140414a8d20e465c786e777d58da70b473d72ac37569651d157548e4e91cf8759e637"
+      },
+      "expiry": 1641657208482
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/cleancode/bin/python3.8.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/cleancode/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/cleancode",
+        "fileHash": "02301eaf2d406c9d74c87edf3051499219bcdb1937905699c608cb0eee12c41f9a3ffd30f6a33d62d136be13adec2d28bdec22518e030af32398eee92a787ac1"
+      },
+      "expiry": 1641657208486
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7",
+        "fileHash": "b824f8ed17830d494e4fd3667419dbdddc2219dfeb57bc73796e241ad4dce6fcef19968003855001ce880cf935afdb89e6ccbd81cceed1d4da96d886cbac0944"
+      },
+      "expiry": 1641657208498
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/cleancode/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/cleancode/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/cleancode",
+        "fileHash": "c5352790f6770de92a4f1db0be02e30b5b7368a0c3b6173a483ba3f83a06897d79a37d6567d93b41d297b8dcf45ebea35db1eeb39ccffae70446840774a50cd1"
+      },
+      "expiry": 1641657208489
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/cleancode/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/cleancode/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/cleancode",
+        "fileHash": "2337f8c755d824f700e61c393a4ff903ed669d942f3b5b33cfdba2672e384aee5f8443398e5fef9ce254ed540c8ff33c25ae556439e28764101d963c0bf366fe"
+      },
+      "expiry": 1641657208492
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/bin/python3.8.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7",
+        "fileHash": "26cb87ae31b4807f0aba374f95a7616384c7d4743846a036941bc7ef8a9b7214e3a0d7f3888fe4cf39440143a9147cf11d794dcf907b14694cdc0ad99a162eee"
+      },
+      "expiry": 1641657208495
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7",
+        "fileHash": "bb372b04e33e8a69ffa4c4ebec49d2e373b77ee8e64a93848e7b37e132d14a4108711da864c395cf790f98dbf3bfda2eb25f5700c5e576cb10896cdfae49f512"
+      },
+      "expiry": 1641657208502
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.11/bin/python3.8.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.11-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11",
+        "fileHash": "304930a40ed7ef5e671b0ffb91962b4fe50647341e6d9ebd619bf147d854f1e628e44636cc64b9c703674149e95161c78e9fa014b18fcee403dc4964b63506d2"
+      },
+      "expiry": 1641657208505
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.11/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.11-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11",
+        "fileHash": "eecffde53d8eb5353a3fd7e025989f2d28cff7b02347ede2a98c55d7f694b15346b2ab4f50187883aeaeba26d47ac1da68db89efc6f76584f4e08f8dbae644cd"
+      },
+      "expiry": 1641657208509
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.11/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.11-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11",
+        "fileHash": "51c517dabe20f4b38176beaa9304f9ed485368c79913afd64c2505347081dfc3864a9c7348d7d71ef4466466dec98c43645c08a010ebb31d928de970e0c76eaf"
+      },
+      "expiry": 1641657208512
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python3.7.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "e69630cb6d5be1d18bbd06bdc3cf69b2718bef6e2b6fc807e03f1d803ce4dfb9581f961033b723b6ac1daba4c1340ced3d1cd81e2353be3af9437d216157bb15"
+      },
+      "expiry": 1641657208588
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "47c45aebcd52c47e1e2b131ffeb6f5c429f3ce8cfccd616d6d1f40c69adb76f90106cd3493e55fe073ca2fb34d585d5bef2a7bedc01566ce436a59fff0623258"
+      },
+      "expiry": 1641657208519
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "66c230643c4d8f290d9ab0f09325a3ce5c691a6a7df705989cac8b3413a40f9c5118857b01ba137215de733c64a286a4c87ef1627c5a99ab6e58d639dc3b063d"
+      },
+      "expiry": 1641657208582
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/envs/django-api/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "2c86658b76fbcefdc7a86b75dcb21d500a38e773fecddb2a51748758bbe140414a8d20e465c786e777d58da70b473d72ac37569651d157548e4e91cf8759e637",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/envs/django-api/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.7-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 7,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.7-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/envs/django-api",
+          "fileHash": "2c86658b76fbcefdc7a86b75dcb21d500a38e773fecddb2a51748758bbe140414a8d20e465c786e777d58da70b473d72ac37569651d157548e4e91cf8759e637",
+          "type": "Unknown",
+          "displayName": "Python 3.8.7 64-bit"
+        }
+      },
+      "expiry": 1639034176029
+    },
+    "/Users/bhuwanbhatt/.pyenv/shims/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "0686940fb1480f4f686e15e0370dc0398ca590848c069429c38a41fa346efd440ecc8889266d3406ee4908f066ed99792cb22de9d7094d5670fac37fce1ac62d",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/shims/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.7.11-final",
+            "major": 3,
+            "minor": 7,
+            "patch": 11,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.7.11-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+          "fileHash": "0686940fb1480f4f686e15e0370dc0398ca590848c069429c38a41fa346efd440ecc8889266d3406ee4908f066ed99792cb22de9d7094d5670fac37fce1ac62d",
+          "type": "Unknown",
+          "displayName": "Python 3.7.11 64-bit"
+        }
+      },
+      "expiry": 1641657341368
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/qair/bin/python3.7.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/qair/bin/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/qair",
+        "fileHash": "36fa9a7e41f0e057900c5f7238c7f215cb7207a6a051b4cf13344fc99fdfadcdd26da60acde3094bbed5868b2903acc4c5c0757c36eef6a483dbf7e76600b14f"
+      },
+      "expiry": 1641657208354
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/qair/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/qair/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/qair",
+        "fileHash": "9256698c180ffb9c0250aa6e736b41e01a0eb752d6f9aaa3ae50da571bb086b692440eca2e1a9375459c26cb66a84db12bfc64a28a5545b7efe1d3b5312ec400"
+      },
+      "expiry": 1641657208359
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/qair/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/qair/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/qair",
+        "fileHash": "62f66870bb88f352651c63a5d77c474deb8aecc0a0a5de9ec91945cab099488286c945272f7af068ad67e0c62050bd8ea006c92c6821171d3556a350b208d7dc"
+      },
+      "expiry": 1641657208363
+    },
+    "InterpreterAutoSeletionRule-currentPath": {
+      "architecture": 3,
+      "path": "/usr/local/opt/python@3.8/bin/python3.8",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.8.12-final",
+        "major": 3,
+        "minor": 8,
+        "patch": 12,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.8.12-final"
+      },
+      "sysPrefix": "/usr/local/Cellar/python@3.8/3.8.12_1/Frameworks/Python.framework/Versions/3.8",
+      "fileHash": "88ffac91ffdeeda6ddf5bdb9d176b464300a5a5d85a14ed8f7d082792f27077a2ab636a28340de880f384a674b4eb5098f26a5fc9552ac2677f2da3c3c99b1d1",
+      "type": "Unknown",
+      "cachedEntry": true
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.7.11 64-bit ('3.7.11': pyenv)",
+        "hash": "66c230643c4d8f290d9ab0f09325a3ce5c691a6a7df705989cac8b3413a40f9c5118857b01ba137215de733c64a286a4c87ef1627c5a99ab6e58d639dc3b063d-8db1ee3c7f0444fb16fb2de16e2275f2"
+      },
+      "expiry": 1640939649115
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.7 64-bit ('3.8.7': pyenv)",
+        "hash": "bb372b04e33e8a69ffa4c4ebec49d2e373b77ee8e64a93848e7b37e132d14a4108711da864c395cf790f98dbf3bfda2eb25f5700c5e576cb10896cdfae49f512-ec77a148903733ab8999c31a29c3dd12"
+      },
+      "expiry": 1640939649132
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/cleancode/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.7 64-bit ('cleancode': venv)",
+        "hash": "2337f8c755d824f700e61c393a4ff903ed669d942f3b5b33cfdba2672e384aee5f8443398e5fef9ce254ed540c8ff33c25ae556439e28764101d963c0bf366fe-5e56ac68d9acf456f41bf4cb3f8a32bb"
+      },
+      "expiry": 1640939649147
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/django-api/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.7 64-bit ('django-api': venv)",
+        "hash": "2c86658b76fbcefdc7a86b75dcb21d500a38e773fecddb2a51748758bbe140414a8d20e465c786e777d58da70b473d72ac37569651d157548e4e91cf8759e637-ebc8a6e8f3717035cdac761414c0a48b"
+      },
+      "expiry": 1640922676838
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/ds/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.7.11 64-bit ('ds': venv)",
+        "hash": "74c1e9c8fd0112731ba90310994f963603e56fc1707f666f62d62785f682936212d43cc77963bd816a40d18bfe27b63fa73467218c2fc22c466d9e4b4363963f-859f28e0bfabc734ed7b4fb3d9556a82"
+      },
+      "expiry": 1640939649167
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/hub/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.7.11 64-bit ('hub': venv)",
+        "hash": "4870dc2928ef13206ea0e3a41ea6a5aa3c9c5472728b2a2429dafe6cd4b2ccd35242bab4d6bc9a2c38f2d11c8a02d5df5341f99cbdf110b25d9117924d5ea88b-9a56e7e0094c1002e23164fdceef239c"
+      },
+      "expiry": 1640939649173
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/list/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.7.11 64-bit ('list': venv)",
+        "hash": "b1ed895e149a621b11266531ee75ab46110487a6e1a7f5ce92d16615d8f5870c289ad5446fb8da042823d651b35d80160b40524eb0137c2e3ff634dc87593878-85161e55c2ab39d67ce08a47679db616"
+      },
+      "expiry": 1640939649177
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/mazaryn/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.7 64-bit ('mazaryn': venv)",
+        "hash": "c0a079a37a67fa091297231aebcf24c88f8f63a34011c65ed8afdd13b9d9a8476a033501782cb326ba7d845ae254c050a782dd7f43ec41c8ff0f243794eb6a57-4da106c0611b64b4023cacd6fb92ba73"
+      },
+      "expiry": 1640939649182
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/mlops/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.7 64-bit ('mlops': venv)",
+        "hash": "2c24064f8d7d92368e5b3cc509ad2c914c596ec53c95fbb7b3d6f9ce1a8acf9bd5dd0b378621a5b626ab0ad490811315c2f8dee755e07d1e35c965eb578222ec-528e87a1164b6343d883f7e8e369bef2"
+      },
+      "expiry": 1640939649189
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/neovim3/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.7.11 64-bit ('neovim3': venv)",
+        "hash": "3dfb90ba62ff14df7af1fa7130235286c97d821e3236d9200db17c83d290c3ed823869e1d8b09c7a58b8c12c6b403eb5b13931649092df2338faaefa6d9fd148-b0d48f6859a4fcfd7b8a1ca5d53d7a22"
+      },
+      "expiry": 1640939649194
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.7.11 64-bit ('numpy_playground': venv)",
+        "hash": "6e8b77c86552fdd535b29a281a829fe4452532c5043216b42d6538ef164f79a19ec3fa33b1733d48899c3fde6107b0d64f386130ee7ee8b28b0fe9913946a716-ab47d78875a61463b3a66f3e3b592e4a"
+      },
+      "expiry": 1640939649199
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/pcrd/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.7.11 64-bit ('pcrd': venv)",
+        "hash": "e584c789a6c4d7cab10adb9a8f6ff8c7ce1d2d52e5178fad4662f13a2b6353e05ed171445b272c6e257a0fbdda9a41c60f5f8b9bcdd9cecd9eb912363c04d888-1309fde3f4b52c491c4aa66596228495"
+      },
+      "expiry": 1640939649204
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/pycord/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.7.11 64-bit ('pycord': venv)",
+        "hash": "a64c6787e30a150762e54f8a1c520bf09461256e9c6169f1b6c36dc4cd758e601b8c318b069f46c1dcdf9c0fffb78bb0c3f7c1f79df2030151a09e5a60cdf8f1-5dfb6459f368e240427969fbdf6196cc"
+      },
+      "expiry": 1640939649209
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/qair/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.7.11 64-bit ('qair': venv)",
+        "hash": "62f66870bb88f352651c63a5d77c474deb8aecc0a0a5de9ec91945cab099488286c945272f7af068ad67e0c62050bd8ea006c92c6821171d3556a350b208d7dc-ad7d72dd7f91d7878e2f6502b3f8ef39"
+      },
+      "expiry": 1640939649214
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.11/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.11 64-bit ('3.8.11': pyenv)",
+        "hash": "51c517dabe20f4b38176beaa9304f9ed485368c79913afd64c2505347081dfc3864a9c7348d7d71ef4466466dec98c43645c08a010ebb31d928de970e0c76eaf-2a15354b0b67616810c79793ab473023"
+      },
+      "expiry": 1640939649122
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "66c230643c4d8f290d9ab0f09325a3ce5c691a6a7df705989cac8b3413a40f9c5118857b01ba137215de733c64a286a4c87ef1627c5a99ab6e58d639dc3b063d",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.7.11-final",
+            "major": 3,
+            "minor": 7,
+            "patch": 11,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.7.11-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+          "fileHash": "66c230643c4d8f290d9ab0f09325a3ce5c691a6a7df705989cac8b3413a40f9c5118857b01ba137215de733c64a286a4c87ef1627c5a99ab6e58d639dc3b063d",
+          "envName": "3.7.11",
+          "type": "Pyenv",
+          "displayName": "Python 3.7.11 64-bit ('3.7.11': pyenv)"
+        }
+      },
+      "expiry": 1640939649337
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "bb372b04e33e8a69ffa4c4ebec49d2e373b77ee8e64a93848e7b37e132d14a4108711da864c395cf790f98dbf3bfda2eb25f5700c5e576cb10896cdfae49f512",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.7-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 7,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.7-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.7",
+          "fileHash": "bb372b04e33e8a69ffa4c4ebec49d2e373b77ee8e64a93848e7b37e132d14a4108711da864c395cf790f98dbf3bfda2eb25f5700c5e576cb10896cdfae49f512",
+          "envName": "3.8.7",
+          "type": "Pyenv",
+          "displayName": "Python 3.8.7 64-bit ('3.8.7': pyenv)"
+        }
+      },
+      "expiry": 1640939649362
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/cleancode/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "2337f8c755d824f700e61c393a4ff903ed669d942f3b5b33cfdba2672e384aee5f8443398e5fef9ce254ed540c8ff33c25ae556439e28764101d963c0bf366fe",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/cleancode/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.7-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 7,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.7-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/cleancode",
+          "fileHash": "2337f8c755d824f700e61c393a4ff903ed669d942f3b5b33cfdba2672e384aee5f8443398e5fef9ce254ed540c8ff33c25ae556439e28764101d963c0bf366fe",
+          "envName": "cleancode",
+          "type": "Venv",
+          "displayName": "Python 3.8.7 64-bit ('cleancode': venv)"
+        }
+      },
+      "expiry": 1640939649376
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/django-api/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "2c86658b76fbcefdc7a86b75dcb21d500a38e773fecddb2a51748758bbe140414a8d20e465c786e777d58da70b473d72ac37569651d157548e4e91cf8759e637",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/django-api/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.7-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 7,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.7-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/django-api",
+          "fileHash": "2c86658b76fbcefdc7a86b75dcb21d500a38e773fecddb2a51748758bbe140414a8d20e465c786e777d58da70b473d72ac37569651d157548e4e91cf8759e637",
+          "envName": "django-api",
+          "type": "Venv",
+          "displayName": "Python 3.8.7 64-bit ('django-api': venv)"
+        }
+      },
+      "expiry": 1640922677001
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/ds/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "74c1e9c8fd0112731ba90310994f963603e56fc1707f666f62d62785f682936212d43cc77963bd816a40d18bfe27b63fa73467218c2fc22c466d9e4b4363963f",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/ds/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.7.11-final",
+            "major": 3,
+            "minor": 7,
+            "patch": 11,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.7.11-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/ds",
+          "fileHash": "74c1e9c8fd0112731ba90310994f963603e56fc1707f666f62d62785f682936212d43cc77963bd816a40d18bfe27b63fa73467218c2fc22c466d9e4b4363963f",
+          "envName": "ds",
+          "type": "Venv",
+          "displayName": "Python 3.7.11 64-bit ('ds': venv)"
+        }
+      },
+      "expiry": 1640939649397
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/hub/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "4870dc2928ef13206ea0e3a41ea6a5aa3c9c5472728b2a2429dafe6cd4b2ccd35242bab4d6bc9a2c38f2d11c8a02d5df5341f99cbdf110b25d9117924d5ea88b",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/hub/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.7.11-final",
+            "major": 3,
+            "minor": 7,
+            "patch": 11,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.7.11-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/hub",
+          "fileHash": "4870dc2928ef13206ea0e3a41ea6a5aa3c9c5472728b2a2429dafe6cd4b2ccd35242bab4d6bc9a2c38f2d11c8a02d5df5341f99cbdf110b25d9117924d5ea88b",
+          "envName": "hub",
+          "type": "Venv",
+          "displayName": "Python 3.7.11 64-bit ('hub': venv)"
+        }
+      },
+      "expiry": 1640939649407
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/list/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "b1ed895e149a621b11266531ee75ab46110487a6e1a7f5ce92d16615d8f5870c289ad5446fb8da042823d651b35d80160b40524eb0137c2e3ff634dc87593878",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/list/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.7.11-final",
+            "major": 3,
+            "minor": 7,
+            "patch": 11,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.7.11-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/list",
+          "fileHash": "b1ed895e149a621b11266531ee75ab46110487a6e1a7f5ce92d16615d8f5870c289ad5446fb8da042823d651b35d80160b40524eb0137c2e3ff634dc87593878",
+          "envName": "list",
+          "type": "Venv",
+          "displayName": "Python 3.7.11 64-bit ('list': venv)"
+        }
+      },
+      "expiry": 1640939649417
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/mazaryn/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "c0a079a37a67fa091297231aebcf24c88f8f63a34011c65ed8afdd13b9d9a8476a033501782cb326ba7d845ae254c050a782dd7f43ec41c8ff0f243794eb6a57",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.7-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 7,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.7-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mazaryn",
+          "fileHash": "c0a079a37a67fa091297231aebcf24c88f8f63a34011c65ed8afdd13b9d9a8476a033501782cb326ba7d845ae254c050a782dd7f43ec41c8ff0f243794eb6a57",
+          "envName": "mazaryn",
+          "type": "Venv",
+          "displayName": "Python 3.8.7 64-bit ('mazaryn': venv)"
+        }
+      },
+      "expiry": 1640939649428
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/mlops/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "2c24064f8d7d92368e5b3cc509ad2c914c596ec53c95fbb7b3d6f9ce1a8acf9bd5dd0b378621a5b626ab0ad490811315c2f8dee755e07d1e35c965eb578222ec",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/mlops/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.7-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 7,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.7-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/mlops",
+          "fileHash": "2c24064f8d7d92368e5b3cc509ad2c914c596ec53c95fbb7b3d6f9ce1a8acf9bd5dd0b378621a5b626ab0ad490811315c2f8dee755e07d1e35c965eb578222ec",
+          "envName": "mlops",
+          "type": "Venv",
+          "displayName": "Python 3.8.7 64-bit ('mlops': venv)"
+        }
+      },
+      "expiry": 1640939649439
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/neovim3/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "3dfb90ba62ff14df7af1fa7130235286c97d821e3236d9200db17c83d290c3ed823869e1d8b09c7a58b8c12c6b403eb5b13931649092df2338faaefa6d9fd148",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/neovim3/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.7.11-final",
+            "major": 3,
+            "minor": 7,
+            "patch": 11,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.7.11-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/neovim3",
+          "fileHash": "3dfb90ba62ff14df7af1fa7130235286c97d821e3236d9200db17c83d290c3ed823869e1d8b09c7a58b8c12c6b403eb5b13931649092df2338faaefa6d9fd148",
+          "envName": "neovim3",
+          "type": "Venv",
+          "displayName": "Python 3.7.11 64-bit ('neovim3': venv)"
+        }
+      },
+      "expiry": 1640939649453
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "6e8b77c86552fdd535b29a281a829fe4452532c5043216b42d6538ef164f79a19ec3fa33b1733d48899c3fde6107b0d64f386130ee7ee8b28b0fe9913946a716",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.7.11-final",
+            "major": 3,
+            "minor": 7,
+            "patch": 11,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.7.11-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/numpy_playground",
+          "fileHash": "6e8b77c86552fdd535b29a281a829fe4452532c5043216b42d6538ef164f79a19ec3fa33b1733d48899c3fde6107b0d64f386130ee7ee8b28b0fe9913946a716",
+          "envName": "numpy_playground",
+          "type": "Venv",
+          "displayName": "Python 3.7.11 64-bit ('numpy_playground': venv)"
+        }
+      },
+      "expiry": 1640939649468
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/pcrd/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "e584c789a6c4d7cab10adb9a8f6ff8c7ce1d2d52e5178fad4662f13a2b6353e05ed171445b272c6e257a0fbdda9a41c60f5f8b9bcdd9cecd9eb912363c04d888",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/pcrd/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.7.11-final",
+            "major": 3,
+            "minor": 7,
+            "patch": 11,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.7.11-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pcrd",
+          "fileHash": "e584c789a6c4d7cab10adb9a8f6ff8c7ce1d2d52e5178fad4662f13a2b6353e05ed171445b272c6e257a0fbdda9a41c60f5f8b9bcdd9cecd9eb912363c04d888",
+          "envName": "pcrd",
+          "type": "Venv",
+          "displayName": "Python 3.7.11 64-bit ('pcrd': venv)"
+        }
+      },
+      "expiry": 1640939649483
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/pycord/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "a64c6787e30a150762e54f8a1c520bf09461256e9c6169f1b6c36dc4cd758e601b8c318b069f46c1dcdf9c0fffb78bb0c3f7c1f79df2030151a09e5a60cdf8f1",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/pycord/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.7.11-final",
+            "major": 3,
+            "minor": 7,
+            "patch": 11,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.7.11-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/pycord",
+          "fileHash": "a64c6787e30a150762e54f8a1c520bf09461256e9c6169f1b6c36dc4cd758e601b8c318b069f46c1dcdf9c0fffb78bb0c3f7c1f79df2030151a09e5a60cdf8f1",
+          "envName": "pycord",
+          "type": "Venv",
+          "displayName": "Python 3.7.11 64-bit ('pycord': venv)"
+        }
+      },
+      "expiry": 1640939649498
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/qair/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "62f66870bb88f352651c63a5d77c474deb8aecc0a0a5de9ec91945cab099488286c945272f7af068ad67e0c62050bd8ea006c92c6821171d3556a350b208d7dc",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/qair/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.7.11-final",
+            "major": 3,
+            "minor": 7,
+            "patch": 11,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.7.11-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/qair",
+          "fileHash": "62f66870bb88f352651c63a5d77c474deb8aecc0a0a5de9ec91945cab099488286c945272f7af068ad67e0c62050bd8ea006c92c6821171d3556a350b208d7dc",
+          "envName": "qair",
+          "type": "Venv",
+          "displayName": "Python 3.7.11 64-bit ('qair': venv)"
+        }
+      },
+      "expiry": 1640939649515
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/3.8.11/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "51c517dabe20f4b38176beaa9304f9ed485368c79913afd64c2505347081dfc3864a9c7348d7d71ef4466466dec98c43645c08a010ebb31d928de970e0c76eaf",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.11-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 11,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.11-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.8.11",
+          "fileHash": "51c517dabe20f4b38176beaa9304f9ed485368c79913afd64c2505347081dfc3864a9c7348d7d71ef4466466dec98c43645c08a010ebb31d928de970e0c76eaf",
+          "envName": "3.8.11",
+          "type": "Pyenv",
+          "displayName": "Python 3.8.11 64-bit ('3.8.11': pyenv)"
+        }
+      },
+      "expiry": 1640939649348
+    },
+    "/Users/bhuwanbhatt/.pyenv/shims/python3.7.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/shims/python3.7",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.7.11-final",
+          "major": 3,
+          "minor": 7,
+          "patch": 11,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.7.11-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+        "fileHash": "63bef2fd75e8a6f89e91b93523383caa2bc40d2d4ea51a6eb1b83cd0f7142b6e204c5591e2d054e9538b8f4821ebf38130f5001bf30e7efbcc2d27d21650a8ab"
+      },
+      "expiry": 1641657208122
+    },
+    "/Users/bhuwanbhatt/.pyenv/shims/python3.7.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.7.11 64-bit",
+        "hash": "63bef2fd75e8a6f89e91b93523383caa2bc40d2d4ea51a6eb1b83cd0f7142b6e204c5591e2d054e9538b8f4821ebf38130f5001bf30e7efbcc2d27d21650a8ab-a9847e3816cd979b55044dd51c73dee9"
+      },
+      "expiry": 1639810463956
+    },
+    "/Users/bhuwanbhatt/.pyenv/shims/python3.7.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "63bef2fd75e8a6f89e91b93523383caa2bc40d2d4ea51a6eb1b83cd0f7142b6e204c5591e2d054e9538b8f4821ebf38130f5001bf30e7efbcc2d27d21650a8ab",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/shims/python3.7",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.7.11-final",
+            "major": 3,
+            "minor": 7,
+            "patch": 11,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.7.11-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/3.7.11",
+          "fileHash": "63bef2fd75e8a6f89e91b93523383caa2bc40d2d4ea51a6eb1b83cd0f7142b6e204c5591e2d054e9538b8f4821ebf38130f5001bf30e7efbcc2d27d21650a8ab",
+          "type": "Unknown",
+          "displayName": "Python 3.7.11 64-bit"
+        }
+      },
+      "expiry": 1639810464135
+    },
+    "pylint_DisableLinterInstallPrompt": true,
+    "/Users/bhuwanbhatt/.pyenv/versions/refactor/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/refactor/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/refactor",
+        "fileHash": "9dfd6465f2c8a7d616d148c5d4c8f61ce853076ca952ed8bd48d40c90350810fe7d15136a8598cd746a29627901615a7b23e18c4ca5c860c7a4f8b94b8cfa495"
+      },
+      "expiry": 1641657208347
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/refactor/bin/python3.8.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/refactor/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/refactor",
+        "fileHash": "4876492b43b54010c3d3d41cf678fc8cba313f9b0ac908c1081ff79c799d0d7faeb7e8bbab19c8d4e049493b424525ca027e9f130ece753b9cff59ebde595ae1"
+      },
+      "expiry": 1641657208540
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/refactor/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/.pyenv/versions/refactor/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.7-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 7,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.7-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/refactor",
+        "fileHash": "411525478ea629421035b2d5cd866233d71362e258fb8c6cf35d2f6ffc4e5f16501d7e70cd4ee431c5a3adfaab612fbb3545d02413f369c0ee83c8ebe8eb4957"
+      },
+      "expiry": 1641657208341
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/refactor/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.7 64-bit ('refactor': venv)",
+        "hash": "9dfd6465f2c8a7d616d148c5d4c8f61ce853076ca952ed8bd48d40c90350810fe7d15136a8598cd746a29627901615a7b23e18c4ca5c860c7a4f8b94b8cfa495-e5f1bd4fd37ca936da797a72f732fd80"
+      },
+      "expiry": 1640939649220
+    },
+    "/Users/bhuwanbhatt/.pyenv/versions/refactor/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "9dfd6465f2c8a7d616d148c5d4c8f61ce853076ca952ed8bd48d40c90350810fe7d15136a8598cd746a29627901615a7b23e18c4ca5c860c7a4f8b94b8cfa495",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/versions/refactor/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.7-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 7,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.7-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/.pyenv/versions/refactor",
+          "fileHash": "9dfd6465f2c8a7d616d148c5d4c8f61ce853076ca952ed8bd48d40c90350810fe7d15136a8598cd746a29627901615a7b23e18c4ca5c860c7a4f8b94b8cfa495",
+          "envName": "refactor",
+          "type": "Venv",
+          "displayName": "Python 3.8.7 64-bit ('refactor': venv)"
+        }
+      },
+      "expiry": 1640939649540
+    },
+    "/Users/bhuwanbhatt/.pyenv/shims/python3.8.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.12 64-bit",
+        "hash": "585ad96dd657ac53c288af4313c510fdc6cef65a70168defacaa946bead5deef2789b31987ef4a5f834b72b2b807184bc90df346be0c126c06cc94a16b7545fe-373d57f7e439bd89895a49ab6535e1f0"
+      },
+      "expiry": 1641657341303
+    },
+    "/Users/bhuwanbhatt/.pyenv/shims/python3.8.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "585ad96dd657ac53c288af4313c510fdc6cef65a70168defacaa946bead5deef2789b31987ef4a5f834b72b2b807184bc90df346be0c126c06cc94a16b7545fe",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/.pyenv/shims/python3.8",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.12-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 12,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.12-final"
+          },
+          "sysPrefix": "/usr/local/Cellar/python@3.8/3.8.12_1/Frameworks/Python.framework/Versions/3.8",
+          "fileHash": "585ad96dd657ac53c288af4313c510fdc6cef65a70168defacaa946bead5deef2789b31987ef4a5f834b72b2b807184bc90df346be0c126c06cc94a16b7545fe",
+          "type": "Unknown",
+          "displayName": "Python 3.8.12 64-bit"
+        }
+      },
+      "expiry": 1641657341397
+    },
+    "/Users/bhuwanbhatt/Documents/test/bin/python3.8.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/test/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/test",
+        "fileHash": "8fe7b88eae26725e95189fea2d4b52358d1e587661295964c9478106545137eb97f2582d7c8c097cdc285d6e2f15ae46814fddfa3bc9a3ef661984998ab72493"
+      },
+      "expiry": 1640927959182
+    },
+    "/Users/bhuwanbhatt/Documents/test/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/test/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/test",
+        "fileHash": "ee9326297fd1c381d45d090c7f40747abab2bfc023685e2cf6059dd7e37165638d427d8eff0a2cdd6da1736cca9dc022d6f2d11e1c1ec6865f961c82710049c2"
+      },
+      "expiry": 1640927959186
+    },
+    "/Users/bhuwanbhatt/Documents/test/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/test/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/test",
+        "fileHash": "0c88dad8cdaf608221b1b68c108a8302259ffc4741237a1ae43316f2d1285a3afdb832bd395990bd4580f1b4a637bad1c5189ea642f423b021d13eadba896bb4"
+      },
+      "expiry": 1640927959190
+    },
+    "/Users/bhuwanbhatt/Documents/algorithms/bin/python3.9.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/algorithms/bin/python3.9",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/algorithms",
+        "fileHash": "cca42ece64b85c47643ed4615e3d699f3e74f14a2eaa432dd0bd21340c005fc4187d38f4ee8eaed993b11e7aec5068db685823c838457cea7be2ea830a9b49a1"
+      },
+      "expiry": 1640927959193
+    },
+    "/Users/bhuwanbhatt/Documents/algorithms/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/algorithms/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/algorithms",
+        "fileHash": "f73182f3df10f21e7fef301bd5072c8b1821f0ecb5e53bfcd2347ce3a003beceba5192fb69ead7d29d5bb61cbb8731be83d5877dbe3bdb6e066f91b472f8b439"
+      },
+      "expiry": 1640927959197
+    },
+    "/Users/bhuwanbhatt/Documents/algorithms/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/algorithms/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/algorithms",
+        "fileHash": "90436434d335c944d946fd54cb9b6f1952832b121a51307bbe979dea967cda5483eb82b91680d7237b879913e0878a6ea243040701090926f69745a288bfab63"
+      },
+      "expiry": 1640927959200
+    },
+    "/Users/bhuwanbhatt/Documents/books/bin/python3.8.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/books/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/books",
+        "fileHash": "7f50c90211539aa11bdc727abe03eeb9d774b2512f694a85d788362ee9599f470967f4d6c550b7301632d824f60d026304982a7bb47fd9698f52ba95a3d6842b"
+      },
+      "expiry": 1640927959227
+    },
+    "/Users/bhuwanbhatt/Documents/books/bin/python.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/books/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/books",
+        "fileHash": "03dc5f372bf780bf1c22b4e16f2d256179013c26e1236d3cd896bd4701799aa5b1e89a0ebd7a4c18d7a7c5f49359aa872053c51cb5d14f7a7e453c411ff5a295"
+      },
+      "expiry": 1640927959242
+    },
+    "/Users/bhuwanbhatt/Documents/books/bin/python3.v3": {
+      "data": {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/books/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/books",
+        "fileHash": "bbedfb4fcab6cfaacc9b6e112375702822d817ed22dc5df29e7e6335ca21fa1f14986daea8972a40744d513086a35ad7bf8dfb2dae7fa5a68e2842986a95abeb"
+      },
+      "expiry": 1640927959246
+    },
+    "/Users/bhuwanbhatt/Documents/algorithms/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.9.9 64-bit ('algorithms': venv)",
+        "hash": "90436434d335c944d946fd54cb9b6f1952832b121a51307bbe979dea967cda5483eb82b91680d7237b879913e0878a6ea243040701090926f69745a288bfab63-d11109378424087a8a20a022f7c01f08"
+      },
+      "expiry": 1640927959456
+    },
+    "/Users/bhuwanbhatt/Documents/books/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.12 64-bit ('books': venv)",
+        "hash": "03dc5f372bf780bf1c22b4e16f2d256179013c26e1236d3cd896bd4701799aa5b1e89a0ebd7a4c18d7a7c5f49359aa872053c51cb5d14f7a7e453c411ff5a295-4a9cdf35308ef313691e601cab5a2675"
+      },
+      "expiry": 1640927959464
+    },
+    "/Users/bhuwanbhatt/Documents/test/bin/python.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.8.12 64-bit ('test': venv)",
+        "hash": "0c88dad8cdaf608221b1b68c108a8302259ffc4741237a1ae43316f2d1285a3afdb832bd395990bd4580f1b4a637bad1c5189ea642f423b021d13eadba896bb4-3343f237c97efa64d9cbeed735c80404"
+      },
+      "expiry": 1640927959470
+    },
+    "/Users/bhuwanbhatt/Documents/algorithms/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "90436434d335c944d946fd54cb9b6f1952832b121a51307bbe979dea967cda5483eb82b91680d7237b879913e0878a6ea243040701090926f69745a288bfab63",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/Documents/algorithms/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.9.9-final",
+            "major": 3,
+            "minor": 9,
+            "patch": 9,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.9.9-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/Documents/algorithms",
+          "fileHash": "90436434d335c944d946fd54cb9b6f1952832b121a51307bbe979dea967cda5483eb82b91680d7237b879913e0878a6ea243040701090926f69745a288bfab63",
+          "envName": "algorithms",
+          "type": "Venv",
+          "displayName": "Python 3.9.9 64-bit ('algorithms': venv)"
+        }
+      },
+      "expiry": 1640927959565
+    },
+    "/Users/bhuwanbhatt/Documents/books/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "03dc5f372bf780bf1c22b4e16f2d256179013c26e1236d3cd896bd4701799aa5b1e89a0ebd7a4c18d7a7c5f49359aa872053c51cb5d14f7a7e453c411ff5a295",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/Documents/books/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.12-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 12,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.12-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/Documents/books",
+          "fileHash": "03dc5f372bf780bf1c22b4e16f2d256179013c26e1236d3cd896bd4701799aa5b1e89a0ebd7a4c18d7a7c5f49359aa872053c51cb5d14f7a7e453c411ff5a295",
+          "envName": "books",
+          "type": "Venv",
+          "displayName": "Python 3.8.12 64-bit ('books': venv)"
+        }
+      },
+      "expiry": 1640927959580
+    },
+    "/Users/bhuwanbhatt/Documents/test/bin/python.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "0c88dad8cdaf608221b1b68c108a8302259ffc4741237a1ae43316f2d1285a3afdb832bd395990bd4580f1b4a637bad1c5189ea642f423b021d13eadba896bb4",
+        "info": {
+          "architecture": 3,
+          "path": "/Users/bhuwanbhatt/Documents/test/bin/python",
+          "version": {
+            "options": {
+              "loose": false,
+              "includePrerelease": false
+            },
+            "loose": false,
+            "raw": "3.8.12-final",
+            "major": 3,
+            "minor": 8,
+            "patch": 12,
+            "prerelease": [
+              "final"
+            ],
+            "build": [],
+            "version": "3.8.12-final"
+          },
+          "sysPrefix": "/Users/bhuwanbhatt/Documents/test",
+          "fileHash": "0c88dad8cdaf608221b1b68c108a8302259ffc4741237a1ae43316f2d1285a3afdb832bd395990bd4580f1b4a637bad1c5189ea642f423b021d13eadba896bb4",
+          "envName": "test",
+          "type": "Venv",
+          "displayName": "Python 3.8.12 64-bit ('test': venv)"
+        }
+      },
+      "expiry": 1640927959591
+    },
+    "InterpreterAutoSeletionRule-workspaceEnvs": {
+      "architecture": 3,
+      "path": "/Users/bhuwanbhatt/Documents/algorithms/bin/python3.9",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.9.9-final",
+        "major": 3,
+        "minor": 9,
+        "patch": 9,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.9.9-final"
+      },
+      "sysPrefix": "/Users/bhuwanbhatt/Documents/algorithms",
+      "fileHash": "cca42ece64b85c47643ed4615e3d699f3e74f14a2eaa432dd0bd21340c005fc4187d38f4ee8eaed993b11e7aec5068db685823c838457cea7be2ea830a9b49a1",
+      "envName": "algorithms",
+      "type": "Venv"
+    },
+    "/Users/bhuwanbhatt/Documents/algorithms/bin/python3.9.interpreter.Details.v7": {
+      "data": {
+        "fileHash": "cca42ece64b85c47643ed4615e3d699f3e74f14a2eaa432dd0bd21340c005fc4187d38f4ee8eaed993b11e7aec5068db685823c838457cea7be2ea830a9b49a1"
+      },
+      "expiry": 1640927960027
+    },
+    "/Users/bhuwanbhatt/Documents/algorithms/bin/python3.9.interpreter.displayName.v7": {
+      "data": {
+        "displayName": "Python 3.9.9 64-bit ('algorithms': venv)",
+        "hash": "cca42ece64b85c47643ed4615e3d699f3e74f14a2eaa432dd0bd21340c005fc4187d38f4ee8eaed993b11e7aec5068db685823c838457cea7be2ea830a9b49a1-9115e27108d1795128ab13b0101cf04b"
+      },
+      "expiry": 1640927960341
+    }
+  },
+  "coc-python|/Users/bhuwanbhatt/Documents/assignment": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:bfe29d9e0b6512fc5c87b5433896b893": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:bfe29d9e0b6512fc5c87b5433896b893": [],
+    "SelectedPythonPath": "/Users/bhuwanbhatt/Documents/assignment/bin/python3",
+    "autoSelectedWorkspacePythonInterpreter-/Users/bhuwanbhatt/Documents/assignment": {
+      "architecture": 3,
+      "path": "/Users/bhuwanbhatt/Documents/assignment/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.8.10-final",
+        "major": 3,
+        "minor": 8,
+        "patch": 10,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.8.10-final"
+      },
+      "sysPrefix": "/Users/bhuwanbhatt/Documents/assignment",
+      "fileHash": "f15b9ddc58cd0db3f30e51163e046efbf13c8d06473c1d2991c26e1ff227bd54abde5c8a4e87f30da1f26a742df7cc1dd54fd3b11b35bfb2c06031a42748032f",
+      "type": "VirtualEnv"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/bhuwanbhatt/Documents/django-api/drf": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:899c89959811912d2d3b48511a8180c0": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:899c89959811912d2d3b48511a8180c0": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/bhuwanbhatt/Documents/django-api/drf": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.9.5-final",
+        "major": 3,
+        "minor": 9,
+        "patch": 5,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.9.5-final"
+      },
+      "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+      "fileHash": "2cf60f8945f5e09e4f17e2476720efb82465a7e549329bff8ae209f4c40415e2af6ec3a4a72899597fdf97f3bde8693af68e86f6dffa8f1786a1e259491d9936",
+      "type": "Unknown",
+      "displayName": "Python 3.9.5 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [],
+    "SelectedPythonPath": "/Users/bhuwanbhatt/.pyenv/versions/django-api/bin/python"
+  },
+  "coc-python|/Users/bhuwanbhatt/Documents/clean-code": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:0032ea0579e37216afebb9899b600f50": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:0032ea0579e37216afebb9899b600f50": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/bhuwanbhatt/Documents/clean-code": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.9.9-final",
+        "major": 3,
+        "minor": 9,
+        "patch": 9,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.9.9-final"
+      },
+      "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+      "fileHash": "d6a6d489dd4eb00b02d3213d192aeba9c519971d6a8a3b603def16f8dfbce6d5d8f7078035d2b08b597fa8c063515a4ae7f16852f9b8ea75f5c8baed42a77f0c",
+      "type": "Unknown",
+      "displayName": "Python 3.9.9 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [],
+    "SelectedPythonPath": "/Users/bhuwanbhatt/.pyenv/versions/cleancode/bin/python"
+  },
+  "coc-python|/Users/bhuwanbhatt": {
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [],
+    "INTERPRETERS_CACHE_v3_PipEnvService": []
+  },
+  "coc-python|/Users/bhuwanbhatt/Documents/mlops": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:911f310fa757be6aca8689d25d538569": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:911f310fa757be6aca8689d25d538569": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/bhuwanbhatt/Documents/mlops": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.9.9-final",
+        "major": 3,
+        "minor": 9,
+        "patch": 9,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.9.9-final"
+      },
+      "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+      "fileHash": "d6a6d489dd4eb00b02d3213d192aeba9c519971d6a8a3b603def16f8dfbce6d5d8f7078035d2b08b597fa8c063515a4ae7f16852f9b8ea75f5c8baed42a77f0c",
+      "type": "Unknown",
+      "displayName": "Python 3.9.9 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [],
+    "SelectedPythonPath": "/Users/bhuwanbhatt/.pyenv/versions/mlops/bin/python"
+  },
+  "coc-python|/Users/bhuwanbhatt/Documents/nb-refactor": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:fb0751c85ab72df45a482a39cd940676": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:fb0751c85ab72df45a482a39cd940676": [],
+    "autoSelectedWorkspacePythonInterpreter-/Users/bhuwanbhatt/Documents/nb-refactor": {
+      "architecture": 3,
+      "path": "/usr/local/bin/python3",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.9.9-final",
+        "major": 3,
+        "minor": 9,
+        "patch": 9,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.9.9-final"
+      },
+      "sysPrefix": "/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9",
+      "fileHash": "d6a6d489dd4eb00b02d3213d192aeba9c519971d6a8a3b603def16f8dfbce6d5d8f7078035d2b08b597fa8c063515a4ae7f16852f9b8ea75f5c8baed42a77f0c",
+      "type": "Unknown",
+      "displayName": "Python 3.9.9 64-bit"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": []
+  },
+  "coc-python|/Users/bhuwanbhatt/Documents": {
+    "INTERPRETERS_CACHE_v3_PipEnvService:ff8845b2b5892b93be00f0d69f53b29c": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService:ff8845b2b5892b93be00f0d69f53b29c": [
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/algorithms/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/algorithms",
+        "fileHash": "90436434d335c944d946fd54cb9b6f1952832b121a51307bbe979dea967cda5483eb82b91680d7237b879913e0878a6ea243040701090926f69745a288bfab63",
+        "envName": "algorithms",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/algorithms/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/algorithms",
+        "fileHash": "f73182f3df10f21e7fef301bd5072c8b1821f0ecb5e53bfcd2347ce3a003beceba5192fb69ead7d29d5bb61cbb8731be83d5877dbe3bdb6e066f91b472f8b439",
+        "envName": "algorithms",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/algorithms/bin/python3.9",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/algorithms",
+        "fileHash": "cca42ece64b85c47643ed4615e3d699f3e74f14a2eaa432dd0bd21340c005fc4187d38f4ee8eaed993b11e7aec5068db685823c838457cea7be2ea830a9b49a1",
+        "envName": "algorithms",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/books/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/books",
+        "fileHash": "03dc5f372bf780bf1c22b4e16f2d256179013c26e1236d3cd896bd4701799aa5b1e89a0ebd7a4c18d7a7c5f49359aa872053c51cb5d14f7a7e453c411ff5a295",
+        "envName": "books",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/books/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/books",
+        "fileHash": "bbedfb4fcab6cfaacc9b6e112375702822d817ed22dc5df29e7e6335ca21fa1f14986daea8972a40744d513086a35ad7bf8dfb2dae7fa5a68e2842986a95abeb",
+        "envName": "books",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/books/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/books",
+        "fileHash": "7f50c90211539aa11bdc727abe03eeb9d774b2512f694a85d788362ee9599f470967f4d6c550b7301632d824f60d026304982a7bb47fd9698f52ba95a3d6842b",
+        "envName": "books",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/test/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/test",
+        "fileHash": "0c88dad8cdaf608221b1b68c108a8302259ffc4741237a1ae43316f2d1285a3afdb832bd395990bd4580f1b4a637bad1c5189ea642f423b021d13eadba896bb4",
+        "envName": "test",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/test/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/test",
+        "fileHash": "ee9326297fd1c381d45d090c7f40747abab2bfc023685e2cf6059dd7e37165638d427d8eff0a2cdd6da1736cca9dc022d6f2d11e1c1ec6865f961c82710049c2",
+        "envName": "test",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/test/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/test",
+        "fileHash": "8fe7b88eae26725e95189fea2d4b52358d1e587661295964c9478106545137eb97f2582d7c8c097cdc285d6e2f15ae46814fddfa3bc9a3ef661984998ab72493",
+        "envName": "test",
+        "type": "Venv"
+      }
+    ],
+    "SelectedPythonPath": "/Users/bhuwanbhatt/Documents/algorithms/bin/python3.9",
+    "autoSelectedWorkspacePythonInterpreter-/Users/bhuwanbhatt/Documents": {
+      "architecture": 3,
+      "path": "/Users/bhuwanbhatt/Documents/algorithms/bin/python3.9",
+      "version": {
+        "options": {
+          "loose": false,
+          "includePrerelease": false
+        },
+        "loose": false,
+        "raw": "3.9.9-final",
+        "major": 3,
+        "minor": 9,
+        "patch": 9,
+        "prerelease": [
+          "final"
+        ],
+        "build": [],
+        "version": "3.9.9-final"
+      },
+      "sysPrefix": "/Users/bhuwanbhatt/Documents/algorithms",
+      "fileHash": "cca42ece64b85c47643ed4615e3d699f3e74f14a2eaa432dd0bd21340c005fc4187d38f4ee8eaed993b11e7aec5068db685823c838457cea7be2ea830a9b49a1",
+      "envName": "algorithms",
+      "type": "Venv"
+    },
+    "INTERPRETERS_CACHE_v3_PipEnvService": [],
+    "INTERPRETERS_CACHE_v3_WorkspaceVirtualEnvService": [
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/algorithms/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/algorithms",
+        "fileHash": "90436434d335c944d946fd54cb9b6f1952832b121a51307bbe979dea967cda5483eb82b91680d7237b879913e0878a6ea243040701090926f69745a288bfab63",
+        "envName": "algorithms",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/algorithms/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/algorithms",
+        "fileHash": "f73182f3df10f21e7fef301bd5072c8b1821f0ecb5e53bfcd2347ce3a003beceba5192fb69ead7d29d5bb61cbb8731be83d5877dbe3bdb6e066f91b472f8b439",
+        "envName": "algorithms",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/algorithms/bin/python3.9",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.9.9-final",
+          "major": 3,
+          "minor": 9,
+          "patch": 9,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.9.9-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/algorithms",
+        "fileHash": "cca42ece64b85c47643ed4615e3d699f3e74f14a2eaa432dd0bd21340c005fc4187d38f4ee8eaed993b11e7aec5068db685823c838457cea7be2ea830a9b49a1",
+        "envName": "algorithms",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/books/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/books",
+        "fileHash": "03dc5f372bf780bf1c22b4e16f2d256179013c26e1236d3cd896bd4701799aa5b1e89a0ebd7a4c18d7a7c5f49359aa872053c51cb5d14f7a7e453c411ff5a295",
+        "envName": "books",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/books/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/books",
+        "fileHash": "bbedfb4fcab6cfaacc9b6e112375702822d817ed22dc5df29e7e6335ca21fa1f14986daea8972a40744d513086a35ad7bf8dfb2dae7fa5a68e2842986a95abeb",
+        "envName": "books",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/books/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/books",
+        "fileHash": "7f50c90211539aa11bdc727abe03eeb9d774b2512f694a85d788362ee9599f470967f4d6c550b7301632d824f60d026304982a7bb47fd9698f52ba95a3d6842b",
+        "envName": "books",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/test/bin/python",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/test",
+        "fileHash": "0c88dad8cdaf608221b1b68c108a8302259ffc4741237a1ae43316f2d1285a3afdb832bd395990bd4580f1b4a637bad1c5189ea642f423b021d13eadba896bb4",
+        "envName": "test",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/test/bin/python3",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/test",
+        "fileHash": "ee9326297fd1c381d45d090c7f40747abab2bfc023685e2cf6059dd7e37165638d427d8eff0a2cdd6da1736cca9dc022d6f2d11e1c1ec6865f961c82710049c2",
+        "envName": "test",
+        "type": "Venv"
+      },
+      {
+        "architecture": 3,
+        "path": "/Users/bhuwanbhatt/Documents/test/bin/python3.8",
+        "version": {
+          "options": {
+            "loose": false,
+            "includePrerelease": false
+          },
+          "loose": false,
+          "raw": "3.8.12-final",
+          "major": 3,
+          "minor": 8,
+          "patch": 12,
+          "prerelease": [
+            "final"
+          ],
+          "build": [],
+          "version": "3.8.12-final"
+        },
+        "sysPrefix": "/Users/bhuwanbhatt/Documents/test",
+        "fileHash": "8fe7b88eae26725e95189fea2d4b52358d1e587661295964c9478106545137eb97f2582d7c8c097cdc285d6e2f15ae46814fddfa3bc9a3ef661984998ab72493",
+        "envName": "test",
+        "type": "Venv"
+      }
+    ]
+  }
+}
