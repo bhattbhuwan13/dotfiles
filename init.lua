@@ -635,14 +635,16 @@ require('lazy').setup({
           settings = {
             pylsp = {
               plugins = {
-                pyflakes = { enabled = false },
-                pycodestyle = { enabled = false },
-                autopep8 = { enabled = false },
+                autopep8 = { enabled = true, maxLineLength = 79 },
+                ruff = { enabled = false },
                 yapf = { enabled = false },
-                mccabe = { enabled = false },
-                pylsp_mypy = { enabled = false },
+                -----------------
+                mccabe = { enabled = true },
+                pyflakes = { enabled = true, maxLineLength = 79 },
+                pycodestyle = { enabled = true, maxLineLength = 79 },
+                pylsp_mypy = { enabled = true },
                 pylsp_black = { enabled = false },
-                pylsp_isort = { enabled = false },
+                pylsp_isort = { enabled = true },
               },
             },
           },
@@ -931,6 +933,6 @@ require('lazy').setup({
     icons = vim.g.have_nerd_font and {} or {},
   },
 })
-
 -- The line beneath this is called `modeline`. See `:help modeline`
 -- vim: ts=2 sts=2 sw=2 et
+--
