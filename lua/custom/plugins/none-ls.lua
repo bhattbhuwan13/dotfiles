@@ -33,9 +33,20 @@ return {
       formatting.prettier.with { filetypes = { 'html', 'json', 'yaml', 'markdown' } },
       formatting.stylua,
       formatting.shfmt.with { args = { '-i', '4' } },
-      formatting.terraform_fmt,
-      require('none-ls.formatting.ruff').with { extra_args = { '--extend-select', 'I' } },
-      require 'none-ls.formatting.ruff_format',
+      require('none-ls.diagnostics.ruff').with { 
+        extra_args = { 
+          '--line-length', '79', 
+          '--select', 'E,W,F,I',
+          '--extend-select', 'E501'  -- Explicitly enable line length checking
+        } 
+      },
+      require('none-ls.formatting.ruff').with { 
+        extra_args = { 
+          '--line-length', '79',
+          '--extend-select', 'I' 
+        } 
+      },
+      require('none-ls.formatting.ruff_format').with { extra_args = { '--line-length', '79' } },
     }
 
     local augroup = vim.api.nvim_create_augroup('LspFormatting', {})

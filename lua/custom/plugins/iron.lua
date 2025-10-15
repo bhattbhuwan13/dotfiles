@@ -10,6 +10,13 @@ return {
           scratch_repl = true,
           -- Your repl definitions come here
           repl_definition = {
+            python = {
+              command = { 'python3' },
+              -- Optional: Use IPython with specific flags
+              -- command = { "ipython", "--no-autoindent" },
+              format = require('iron.fts.common').bracketed_paste_python,
+              env = { PYTHON_BASIC_REPL = '1' }, -- Required for Python 3.13+
+            },
             sh = {
               -- Can be a table or a function that
               -- returns a table (see below)
@@ -18,7 +25,8 @@ return {
           },
           -- How the repl window will be displayed
           -- See below for more information
-          repl_open_cmd = require('iron.view').bottom(40),
+          -- repl_open_cmd = require('iron.view').bottom(40),
+          repl_open_cmd = 'vertical botright 80 split',
         },
         -- Iron doesn't set keymaps by default anymore.
         -- You can set them here or manually add keymaps to the functions in iron.core
