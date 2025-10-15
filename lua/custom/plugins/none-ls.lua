@@ -11,7 +11,7 @@ return {
   },
   config = function()
     local null_ls = require 'null-ls'
-    local formatting = null_ls.builtins.formatting   -- to setup formatters
+    local formatting = null_ls.builtins.formatting -- to setup formatters
     local diagnostics = null_ls.builtins.diagnostics -- to setup linters
 
     -- list of formatters & linters for mason to install
@@ -19,7 +19,7 @@ return {
       ensure_installed = {
         'checkmake',
         'prettier', -- ts/js formatter
-        'stylua',   -- lua formatter
+        'stylua', -- lua formatter
         'eslint_d', -- ts/js linter
         'shfmt',
         'ruff',
@@ -30,21 +30,26 @@ return {
 
     local sources = {
       diagnostics.checkmake,
-      formatting.prettier.with { filetypes = { 'html', 'json', 'yaml', 'markdown' } },
+      formatting.prettier.with { filetypes = { 'html', 'json', 'yaml', 'markdown', 'lua' } },
       formatting.stylua,
       formatting.shfmt.with { args = { '-i', '4' } },
-      require('none-ls.diagnostics.ruff').with { 
-        extra_args = { 
-          '--line-length', '79', 
-          '--select', 'E,W,F,I',
-          '--extend-select', 'E501'  -- Explicitly enable line length checking
-        } 
+      require('none-ls.diagnostics.ruff').with {
+        extra_args = {
+          '--line-length',
+          '79',
+          '--select',
+          'E,W,F,I',
+          '--extend-select',
+          'E501', -- Explicitly enable line length checking
+        },
       },
-      require('none-ls.formatting.ruff').with { 
-        extra_args = { 
-          '--line-length', '79',
-          '--extend-select', 'I' 
-        } 
+      require('none-ls.formatting.ruff').with {
+        extra_args = {
+          '--line-length',
+          '79',
+          '--extend-select',
+          'I',
+        },
       },
       require('none-ls.formatting.ruff_format').with { extra_args = { '--line-length', '79' } },
     }
