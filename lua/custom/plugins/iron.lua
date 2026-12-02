@@ -11,7 +11,11 @@ return {
           -- Your repl definitions come here
           repl_definition = {
             python = {
-              command = { 'python3' },
+              -- Use the project's .venv Python when there is one, so `import <your package>` works
+              command = function()
+                local venv_py = vim.fn.getcwd() .. '/.venv/bin/python'
+                return { vim.fn.executable(venv_py) == 1 and venv_py or 'python3' }
+              end,
               -- Optional: Use IPython with specific flags
               -- command = { "ipython", "--no-autoindent" },
               format = require('iron.fts.common').bracketed_paste_python,
@@ -30,19 +34,21 @@ return {
         },
         -- Iron doesn't set keymaps by default anymore.
         -- You can set them here or manually add keymaps to the functions in iron.core
+        -- All REPL keys live under <leader>i so they don't collide with
+        -- Telescope (<leader>s), code actions (<leader>c) or rename (<leader>r).
         keymaps = {
-          send_motion = '<space>sc',
-          visual_send = '<space>sc',
-          send_file = '<space>sf',
-          send_line = '<space>sl',
-          send_mark = '<space>sm',
-          mark_motion = '<space>mc',
-          mark_visual = '<space>mc',
-          remove_mark = '<space>md',
-          cr = '<space>s<cr>',
-          interrupt = '<space>s<space>',
-          exit = '<space>sq',
-          clear = '<space>cl',
+          send_motion = '<leader>ic',
+          visual_send = '<leader>ic',
+          send_file = '<leader>if',
+          send_line = '<leader>il',
+          send_mark = '<leader>im',
+          mark_motion = '<leader>iM',
+          mark_visual = '<leader>iM',
+          remove_mark = '<leader>id',
+          cr = '<leader>i<cr>',
+          interrupt = '<leader>ii',
+          exit = '<leader>iq',
+          clear = '<leader>ix',
         },
         -- If the highlight is on, you can change how it looks
         -- For the available options, check nvim_set_hl
@@ -53,10 +59,10 @@ return {
       }
 
       -- iron also has a list of commands, see :h iron-commands for all available commands
-      vim.keymap.set('n', '<space>rs', '<cmd>IronRepl<cr>')
-      vim.keymap.set('n', '<space>rr', '<cmd>IronRestart<cr>')
-      vim.keymap.set('n', '<space>rf', '<cmd>IronFocus<cr>')
-      vim.keymap.set('n', '<space>rh', '<cmd>IronHide<cr>')
+      vim.keymap.set('n', '<leader>ir', '<cmd>IronRepl<cr>', { desc = 'Iron: open [R]EPL' })
+      vim.keymap.set('n', '<leader>iR', '<cmd>IronRestart<cr>', { desc = 'Iron: [R]estart REPL' })
+      vim.keymap.set('n', '<leader>iF', '<cmd>IronFocus<cr>', { desc = 'Iron: [F]ocus REPL' })
+      vim.keymap.set('n', '<leader>ih', '<cmd>IronHide<cr>', { desc = 'Iron: [H]ide REPL' })
     end,
   },
 }
