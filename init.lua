@@ -177,6 +177,28 @@ vim.diagnostic.config {
 }
 vim.keymap.set('n', '<leader>e', vim.diagnostic.open_float, { desc = 'Show line diagnostics' })
 
+-- Restart Neovim with the current config, reopening your files and splits.
+-- <leader>R saves everything, stores a session, runs :restart, and the
+-- VimEnter autocmd below loads that session once on the way back up.
+local restart_session = vim.fn.stdpath 'state' .. '/restart-session.vim'
+vim.opt.sessionoptions:remove 'terminal' -- don't bring back REPL/terminal windows as empty terminals
+
+vim.keymap.set('n', '<leader>R', function()
+  vim.cmd 'silent! wall'
+  vim.cmd('mksession! ' .. vim.fn.fnameescape(restart_session))
+  vim.cmd 'restart'
+end, { desc = '[R]estart Neovim (keep open files)' })
+
+vim.api.nvim_create_autocmd('VimEnter', {
+  nested = true,
+  callback = function()
+    if vim.fn.filereadable(restart_session) == 1 then
+      vim.cmd('silent! source ' .. vim.fn.fnameescape(restart_session))
+      os.remove(restart_session)
+    end
+  end,
+})
+
 -- Exit terminal mode in the builtin terminal with a shortcut that is a bit easier
 -- for people to discover. Otherwise, you normally need to press <C-\><C-n>, which
 -- is not what someone will guess without a bit more experience.
@@ -334,6 +356,7 @@ require('lazy').setup({
         { '<leader>t', group = '[T]est / [T]oggle' },
         { '<leader>i', group = '[I]ron REPL', mode = { 'n', 'v' } },
         { '<leader>x', group = 'Trouble' },
+        { '<leader>g', group = '[G]it' },
         { '<leader>h', group = 'Git [H]unk', mode = { 'n', 'v' } },
       },
     },
@@ -593,7 +616,7 @@ require('lazy').setup({
           -- code, if the language server you are using supports them
           --
           -- This may be unwanted, since they displace some of your code
-          if client and client.supports_method(vim.lsp.protocol.Methods.textDocument_inlayHint) then
+          if client and client:supports_method(vim.lsp.protocol.Methods.textDocument_inlayHint) then
             map('<leader>th', function()
               vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled { bufnr = event.buf })
             end, '[T]oggle Inlay [H]ints')
@@ -862,45 +885,61 @@ require('lazy').setup({
     end,
   },
   { -- Highlight, edit, and navigate code
+    -- Uses the `main` branch: `master` is locked to Neovim 0.11 and crashes on 0.12.
+    -- Needs the tree-sitter CLI (>= 0.26.1) to build parsers: brew install tree-sitter-cli
     'nvim-treesitter/nvim-treesitter',
+    branch = 'main',
+    lazy = false, -- this branch doesn't support lazy-loading
     build = ':TSUpdate',
-    main = 'nvim-treesitter.configs', -- Sets main module to use for opts
-    -- [[ Configure Treesitter ]] See `:help nvim-treesitter`
-    opts = {
-      ensure_installed = {
+    config = function()
+      local ts = require 'nvim-treesitter'
+      if not ts.install then
+        -- Still on the old `master` checkout: run :Lazy sync, then restart.
+        vim.notify('nvim-treesitter is still on the old branch: run :Lazy sync, then restart', vim.log.levels.WARN)
+        return
+      end
+
+      -- Parsers to install (installs in the background; already-installed ones are skipped)
+      ts.install {
         'python',
         'bash',
         'c',
+        'csv',
         'diff',
+        'dockerfile',
+        'dot',
+        'gitcommit',
+        'gitignore',
         'html',
+        'ini',
+        'javascript',
+        'json',
         'lua',
         'luadoc',
         'markdown',
         'markdown_inline',
         'query',
+        'requirements',
+        'terraform',
+        'toml',
         'vim',
         'vimdoc',
-        'dockerfile',
-        'dot',
-        'terraform',
-      },
-      -- Autoinstall languages that are not installed
-      auto_install = true,
-      highlight = {
-        enable = true,
-        -- Some languages depend on vim's regex highlighting system (such as Ruby) for indent rules.
-        --  If you are experiencing weird indenting issues, add the language to
-        --  the list of additional_vim_regex_highlighting and disabled languages for indent.
-        additional_vim_regex_highlighting = { 'ruby' },
-      },
-      indent = { enable = true, disable = { 'ruby' } },
-    },
-    -- There are additional nvim-treesitter modules that you can use to interact
-    -- with nvim-treesitter. You should go explore a few and see what interests you:
-    --
-    --    - Incremental selection: Included, see `:help nvim-treesitter-incremental-selection-mod`
+        'yaml',
+      }
+
+      -- Turn on treesitter highlighting + indentation for any filetype that has a parser
+      vim.api.nvim_create_autocmd('FileType', {
+        group = vim.api.nvim_create_augroup('treesitter-start', { clear = true }),
+        callback = function(args)
+          if pcall(vim.treesitter.start, args.buf) then
+            vim.bo[args.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+          end
+        end,
+      })
+    end,
+    -- Worth exploring later:
     --    - Show your current context: https://github.com/nvim-treesitter/nvim-treesitter-context
-    --    - Treesitter + textobjects: https://github.com/nvim-treesitter/nvim-treesitter-textobjects
+    --    - Treesitter + textobjects: https://github.com/nvim-treesitter/nvim-treesitter-textobjects (use its `main` branch too)
   },
 
   -- The following comments only work if you have downloaded the kickstart repo, not just copy pasted the
